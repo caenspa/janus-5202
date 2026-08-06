@@ -1,5 +1,5 @@
 var a00105 =
 [
-    [ "FERS_OpenRawDataFile", "a00105.html#ga10c140e54b05b1e15e19c68e3dafe0fc", null ],
-    [ "FERS_CloseRawDataFile", "a00105.html#ga2ee6010bc7e1a3068abc09d5379c18e8", null ]
+    [ "FERS_LibMsg", "a00105.html#ga2d10ae0890e921aa25a4363e8a3aea36", null ],
+    [ "FERS_GetLastError", "a00105.html#ga15a1040f0b17524bf68ca76ded3edcf6", null ]
 ];

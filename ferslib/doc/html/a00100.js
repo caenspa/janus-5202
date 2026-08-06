@@ -1,5 +1,5 @@
 var a00100 =
 [
-    [ "max", "a00100.html#gaffe776513b24d84b39af8ab0930fef7f", null ],
-    [ "min", "a00100.html#gac6afabdc09a49a433ee19d8a9486056d", null ]
+    [ "CFG_HARD", "a00100.html#ga41ae0eb8c552d5b754c0e36f6073abbc", null ],
+    [ "CFG_SOFT", "a00100.html#gaa0e0145c6c9df17e0633185892125c00", null ]
 ];

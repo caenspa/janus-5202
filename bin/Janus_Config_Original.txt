@@ -26,6 +26,8 @@ EnableTempFeedback                 0                   # Enable Vbias Temperatur
 # RunCtrl
 # ------------------------------------------------------------------------------------------
 StartRunMode                       ASYNC               # Start of Run mode. Options: ASYNC, CHAIN_T0, CHAIN_T1, TDL
+ExtRunSource                       LEMO_RA             # Command Trigger Source for DT5215 DCommand. Options: SYNC-IN, LEMO_RA, LEMO_RB, LEMO_FA, LEMO_FB
+GPSTimeUTC                         2030-06-20 16:30:00  # GPS Time in UTC format ISO 8601 (YYYY-MM-DD HH:MM:SS) to be used for the start run signal
 StopRunMode                        MANUAL              # Run Stop Mode. Options: MANUAL, PRESET_TIME, PRESET_COUNTS
 EventBuildingMode                  DISABLED            # DISABLED: no event building, TRGTIME_SORTING: event sorting by Trigger Time stamp, TRGID_SORTING: event sorting by Trigger ID. Options: DISABLED, TRGTIME_SORTING, TRGID_SORTING
 TstampCoincWindow                  100 ns              # Coincidence Window for Event Building based on time stamp
@@ -36,12 +38,12 @@ JobLastRun                         5                   # Last Run of the Job
 RunSleep                           0 s                 # Wait Time between runs of a job
 EnableJobs                         0                   # Enable Jobs
 RunNumber_AutoIncr                 0                   # Run Number auto increment
-DataAnalysis					   ALL				   # Data Analysis Enable/disable mask. Options: ALL, CNT_ONLY, DISABLED
+DataAnalysis                       ALL                 # Data Analysis Enable/disable mask. Options: ALL, CNT_ONLY, DISABLED
 DataFilePath                       DataFiles           # Destination folder to save the output files
 OF_OutFileUnit                     LSB                 # ToA and ToT unit. Options: LSB, ns
 OF_EnMaxSize                       0                   # Limited Max File List Size
 OF_MaxSize                         1 GB                # Max size of List files (in Bytes), minimum size allowed 1 MB
-OF_RawData                         0	               # Event List file (Raw Data)
+OF_RawData                         0                   # Event List file (Raw Data)
 OF_ListBin                         0                   # Event List file (binary)
 OF_ListAscii                       0                   # Event List file (ASCII)
 OF_ListCSV                         0                   # Event List file (CSV)

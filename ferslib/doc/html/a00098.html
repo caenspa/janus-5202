@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.13.2"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>CAEN FERS Library: Handles and indexing</title>
+<title>CAEN FERS Library: FERS Flash constants</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -101,235 +101,135 @@ $(function(){initNavTree('a00098.html',''); initResizable(true); });
 <div class="header">
   <div class="summary">
 <a href="#define-members">Macros</a>  </div>
-  <div class="headertitle"><div class="title">Handles and indexing<div class="ingroups"><a class="el" href="a00086.html">Macros</a></div></div></div>
+  <div class="headertitle"><div class="title">FERS Flash constants<div class="ingroups"><a class="el" href="a00086.html">Macros</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Handles and indexing.  
+<p>FERS Flash constants.  
 <a href="#details">More...</a></p>
 <div class="dynheader">
-Collaboration diagram for Handles and indexing:</div>
+Collaboration diagram for FERS Flash constants:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="a00098.svg" width="275" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="a00098.svg" width="274" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:gada24a03855f045f1b01277d85fc1c2c9" id="r_gada24a03855f045f1b01277d85fc1c2c9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gada24a03855f045f1b01277d85fc1c2c9">FERS_INDEX</a>(handle)</td></tr>
-<tr class="separator:gada24a03855f045f1b01277d85fc1c2c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gad154e7a7b1b1835eccf7c01be2e3f22c" id="r_gad154e7a7b1b1835eccf7c01be2e3f22c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad154e7a7b1b1835eccf7c01be2e3f22c">FERS_CONNECTIONTYPE</a>(handle)</td></tr>
-<tr class="separator:gad154e7a7b1b1835eccf7c01be2e3f22c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gafe839bf7b22bc6ebf551a85d6fd5a6c4" id="r_gafe839bf7b22bc6ebf551a85d6fd5a6c4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafe839bf7b22bc6ebf551a85d6fd5a6c4">FERS_CONNECTIONTYPE_ETH</a>&#160;&#160;&#160;0x00000</td></tr>
-<tr class="separator:gafe839bf7b22bc6ebf551a85d6fd5a6c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga170c56ab0985e6d314e178b5838b3324" id="r_ga170c56ab0985e6d314e178b5838b3324"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga170c56ab0985e6d314e178b5838b3324">FERS_CONNECTIONTYPE_USB</a>&#160;&#160;&#160;0x10000</td></tr>
-<tr class="separator:ga170c56ab0985e6d314e178b5838b3324"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaa6286033eebcd70a907212bf0500a973" id="r_gaa6286033eebcd70a907212bf0500a973"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa6286033eebcd70a907212bf0500a973">FERS_CONNECTIONTYPE_TDL</a>&#160;&#160;&#160;0x20000</td></tr>
-<tr class="separator:gaa6286033eebcd70a907212bf0500a973"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga3bccd24a3657fca3680ccc865fbc8188" id="r_ga3bccd24a3657fca3680ccc865fbc8188"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3bccd24a3657fca3680ccc865fbc8188">FERS_CONNECTIONTYPE_CNC</a>&#160;&#160;&#160;0x80000</td></tr>
-<tr class="separator:ga3bccd24a3657fca3680ccc865fbc8188"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga8d8172791483ea582016390407ea0bfd" id="r_ga8d8172791483ea582016390407ea0bfd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8d8172791483ea582016390407ea0bfd">FERS_NODE</a>(handle)</td></tr>
-<tr class="separator:ga8d8172791483ea582016390407ea0bfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga2f231dd77081b11594fb9565dad3347c" id="r_ga2f231dd77081b11594fb9565dad3347c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2f231dd77081b11594fb9565dad3347c">FERS_CHAIN</a>(handle)</td></tr>
-<tr class="separator:ga2f231dd77081b11594fb9565dad3347c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga42746935cf618a8db41bce7343371bb0" id="r_ga42746935cf618a8db41bce7343371bb0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga42746935cf618a8db41bce7343371bb0">FERS_CNCINDEX</a>(handle)</td></tr>
-<tr class="separator:ga42746935cf618a8db41bce7343371bb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga2d72378af61f40dae35ae9745738bf34" id="r_ga2d72378af61f40dae35ae9745738bf34"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2d72378af61f40dae35ae9745738bf34">FERS_CNC_HANDLE</a>(handle)</td></tr>
-<tr class="separator:ga2d72378af61f40dae35ae9745738bf34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4cc14e2c99ae7f8e5a8e371d03c8532c" id="r_ga4cc14e2c99ae7f8e5a8e371d03c8532c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4cc14e2c99ae7f8e5a8e371d03c8532c">FLASH_PAGE_SIZE</a>&#160;&#160;&#160;528</td></tr>
+<tr class="separator:ga4cc14e2c99ae7f8e5a8e371d03c8532c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gac5d3477935ef2a1c185d9f336a347ea9" id="r_gac5d3477935ef2a1c185d9f336a347ea9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac5d3477935ef2a1c185d9f336a347ea9">FLASH_BIC_PAGE</a>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:gac5d3477935ef2a1c185d9f336a347ea9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaafceb8bdd44d1bd4f2e55cc3b97871c0" id="r_gaafceb8bdd44d1bd4f2e55cc3b97871c0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaafceb8bdd44d1bd4f2e55cc3b97871c0">FLASH_PEDCALIB_PAGE</a>&#160;&#160;&#160;4</td></tr>
+<tr class="separator:gaafceb8bdd44d1bd4f2e55cc3b97871c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa549c380b67e1f1c01191aba41ee97cc" id="r_gaa549c380b67e1f1c01191aba41ee97cc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa549c380b67e1f1c01191aba41ee97cc">FLASH_PEDCALIB_BCK_PAGE</a>&#160;&#160;&#160;5</td></tr>
+<tr class="separator:gaa549c380b67e1f1c01191aba41ee97cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga2056863e356cbeb8ea5510a4c1b12b42" id="r_ga2056863e356cbeb8ea5510a4c1b12b42"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2056863e356cbeb8ea5510a4c1b12b42">FLASH_THR_OFFS_PAGE</a>&#160;&#160;&#160;4</td></tr>
+<tr class="separator:ga2056863e356cbeb8ea5510a4c1b12b42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga1042a12b33cf4e62e7be9582b3723385" id="r_ga1042a12b33cf4e62e7be9582b3723385"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1042a12b33cf4e62e7be9582b3723385">FLASH_THR_OFFS_BCK_PAGE</a>&#160;&#160;&#160;5</td></tr>
+<tr class="separator:ga1042a12b33cf4e62e7be9582b3723385"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<p>Handles and indexing. </p>
+<p>FERS Flash constants. </p>
 <h2 class="groupheader">Macro Definition Documentation</h2>
-<a id="gada24a03855f045f1b01277d85fc1c2c9" name="gada24a03855f045f1b01277d85fc1c2c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gada24a03855f045f1b01277d85fc1c2c9">&#9670;&#160;</a></span>FERS_INDEX</h2>
+<a id="ga4cc14e2c99ae7f8e5a8e371d03c8532c" name="ga4cc14e2c99ae7f8e5a8e371d03c8532c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4cc14e2c99ae7f8e5a8e371d03c8532c">&#9670;&#160;</a></span>FLASH_PAGE_SIZE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define FERS_INDEX</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
-          <td></td>
+          <td class="memname">#define FLASH_PAGE_SIZE&#160;&#160;&#160;528</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((handle) &amp; 0xFF)</div>
-</div><!-- fragment --><p>Board Index </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00444">444</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="gad154e7a7b1b1835eccf7c01be2e3f22c" name="gad154e7a7b1b1835eccf7c01be2e3f22c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad154e7a7b1b1835eccf7c01be2e3f22c">&#9670;&#160;</a></span>FERS_CONNECTIONTYPE</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CONNECTIONTYPE</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((handle) &amp; 0xF0000)</div>
-</div><!-- fragment --><p>Connection Type </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00445">445</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="gafe839bf7b22bc6ebf551a85d6fd5a6c4" name="gafe839bf7b22bc6ebf551a85d6fd5a6c4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafe839bf7b22bc6ebf551a85d6fd5a6c4">&#9670;&#160;</a></span>FERS_CONNECTIONTYPE_ETH</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CONNECTIONTYPE_ETH&#160;&#160;&#160;0x00000</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Handle bit for eth connection </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00446">446</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="ga170c56ab0985e6d314e178b5838b3324" name="ga170c56ab0985e6d314e178b5838b3324"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga170c56ab0985e6d314e178b5838b3324">&#9670;&#160;</a></span>FERS_CONNECTIONTYPE_USB</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CONNECTIONTYPE_USB&#160;&#160;&#160;0x10000</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Handle bit for usb connection </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00447">447</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="gaa6286033eebcd70a907212bf0500a973" name="gaa6286033eebcd70a907212bf0500a973"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa6286033eebcd70a907212bf0500a973">&#9670;&#160;</a></span>FERS_CONNECTIONTYPE_TDL</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CONNECTIONTYPE_TDL&#160;&#160;&#160;0x20000</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Handle bit for tdl connection </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00448">448</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="ga3bccd24a3657fca3680ccc865fbc8188" name="ga3bccd24a3657fca3680ccc865fbc8188"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3bccd24a3657fca3680ccc865fbc8188">&#9670;&#160;</a></span>FERS_CONNECTIONTYPE_CNC</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CONNECTIONTYPE_CNC&#160;&#160;&#160;0x80000</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Handle bit for connection to concentrator only </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00449">449</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="ga8d8172791483ea582016390407ea0bfd" name="ga8d8172791483ea582016390407ea0bfd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8d8172791483ea582016390407ea0bfd">&#9670;&#160;</a></span>FERS_NODE</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_NODE</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((handle &gt;&gt; 20) &amp; 0xF)</div>
-</div><!-- fragment --><p>Tdl node index </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00450">450</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="ga2f231dd77081b11594fb9565dad3347c" name="ga2f231dd77081b11594fb9565dad3347c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2f231dd77081b11594fb9565dad3347c">&#9670;&#160;</a></span>FERS_CHAIN</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CHAIN</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((handle &gt;&gt; 24) &amp; 0xF)</div>
-</div><!-- fragment --><p>Tdl chain index </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00451">451</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="ga42746935cf618a8db41bce7343371bb0" name="ga42746935cf618a8db41bce7343371bb0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga42746935cf618a8db41bce7343371bb0">&#9670;&#160;</a></span>FERS_CNCINDEX</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CNCINDEX</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">((handle &gt;&gt; 30) &amp; 0xF)</div>
-</div><!-- fragment --><p>Concentrator index </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00452">452</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="ga2d72378af61f40dae35ae9745738bf34" name="ga2d72378af61f40dae35ae9745738bf34"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2d72378af61f40dae35ae9745738bf34">&#9670;&#160;</a></span>FERS_CNC_HANDLE</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define FERS_CNC_HANDLE</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">(0x80000 | ((handle &gt;&gt; 30) &amp; 0xF))</div>
-</div><!-- fragment --><p>returns the CNC handle to which a FERS unit is connected </p>
+<p>flash page size for AT54DB321 </p>
 
 <p class="definition">Definition at line <a class="el" href="a00062_source.html#l00453">453</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="gac5d3477935ef2a1c185d9f336a347ea9" name="gac5d3477935ef2a1c185d9f336a347ea9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac5d3477935ef2a1c185d9f336a347ea9">&#9670;&#160;</a></span>FLASH_BIC_PAGE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FLASH_BIC_PAGE&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>flash page with Board IDcard </p>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00454">454</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="gaafceb8bdd44d1bd4f2e55cc3b97871c0" name="gaafceb8bdd44d1bd4f2e55cc3b97871c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaafceb8bdd44d1bd4f2e55cc3b97871c0">&#9670;&#160;</a></span>FLASH_PEDCALIB_PAGE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FLASH_PEDCALIB_PAGE&#160;&#160;&#160;4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>flash page with Pedestal calibration XROC </p>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00456">456</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="gaa549c380b67e1f1c01191aba41ee97cc" name="gaa549c380b67e1f1c01191aba41ee97cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa549c380b67e1f1c01191aba41ee97cc">&#9670;&#160;</a></span>FLASH_PEDCALIB_BCK_PAGE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FLASH_PEDCALIB_BCK_PAGE&#160;&#160;&#160;5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>flash page with Pedestal calibration (backup) XROC </p>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00457">457</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="ga2056863e356cbeb8ea5510a4c1b12b42" name="ga2056863e356cbeb8ea5510a4c1b12b42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2056863e356cbeb8ea5510a4c1b12b42">&#9670;&#160;</a></span>FLASH_THR_OFFS_PAGE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FLASH_THR_OFFS_PAGE&#160;&#160;&#160;4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>flash page with Threshold Offset calibration 5256 </p>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00459">459</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="ga1042a12b33cf4e62e7be9582b3723385" name="ga1042a12b33cf4e62e7be9582b3723385"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1042a12b33cf4e62e7be9582b3723385">&#9670;&#160;</a></span>FLASH_THR_OFFS_BCK_PAGE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FLASH_THR_OFFS_BCK_PAGE&#160;&#160;&#160;5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>flash page with Threshold Offset calibration (backup) 5256 </p>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00460">460</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -338,7 +238,7 @@ Macros</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

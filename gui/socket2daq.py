@@ -2,7 +2,7 @@ import socket
 from threading import Thread, Lock
 import time
 
-import shared as sh
+import janus_shared as sh
 
 class socket2daq:
 	def __init__(self, host='', port=50017):
@@ -164,7 +164,19 @@ def GetString():
 	if not SckConnected: return ''
 	cmsg = sock.recv_data()
 	SckError = sock.error
-	return cmsg.decode('utf-8')
+
+	#1) UTF-8 strict
+	try:
+		return cmsg.decode('utf-8')
+	except UnicodeDecodeError: 
+		# 2) Common fallback into cp1252 or latin-1
+		for enc in ("cp1252", "latin-1"):
+			try:
+				return cmsg.decode(enc)
+			except UnicodeDecodeError:
+				pass
+		# 3) Last resort: decode with replacement characters for undecodable bytes
+		return cmsg.decode('utf-8', errors='replace')
 
 def GetData():
 	global sock, SckConnected, SckError

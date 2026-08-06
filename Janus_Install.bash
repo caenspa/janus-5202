@@ -159,12 +159,12 @@ while true; do
 	echo "Select the action to perform:"
 	echo "0. Full installation (suggested for Ubuntu and Fedora distribution or when the requirements are satisfied"
 	echo "Or select one of the following installation step:"
-	echo "2. Check installation requirements"
-	echo "3. Install FERSlib and Janus"
-	echo "4. Configure USB permission rules"
+	echo "1. Check installation requirements"
+	echo "2. Install FERSlib and Janus"
+	echo "3. Configure USB permission rules"
 	echo "q. Quit this installer"
 	echo ""
-	read -rp "Enter your choice (1-4): " choice
+	read -rp "Enter your choice: " choice
 	echo ""
 	
 	case "$choice" in
@@ -174,29 +174,36 @@ while true; do
 			CheckRequirements $dist
 			ret0=$?
 			if [ $ret0 -ne 0 ]; then
-				echo "Check requirements function exits with error $ret0. Exiting ..."
+				echo -e "${Red}Check requirements function exits with error $ret0. Exiting ...${Clear}"
+				break    
 			fi
 			Installation
-			ret0=$?
-			if [ $ret0 -ne 0 ]; then
-				echo "FERSlib and Janus installation exits with error $ret0. Exiting ..."
+			ret1=$?
+			if [ $ret1 -ne 0 ]; then
+				echo -e "${Red}FERSlib and Janus installation exits with error $ret1. Exiting ...${Clear}"
+				break
 			fi
 			CfgUSB
-			ret0=$?
-			if [ $ret0 -ne 0 ]; then
-				echo "Configure USB permission rules exits with error $ret0. Exiting ..."
+			ret2=$?
+			if [ $ret2 -ne 0 ]; then
+				echo -e "${Red}Configure USB permission rules exits with error $ret2. Exiting ...${Clear}"
+				break
 			fi			
+
+			echo -e "${Green}Janus full installation completed succesfully${Clear}"
+			break
 			#iCheck=1
 			#iInstall=1
 			#iSetRule=1
 			;;
-	
+
 		1)	
 			echo "Requirements check selected"
 			CheckRequirements $dist 
 			ret0=$?
 			if [ $ret0 -ne 0 ]; then
-				echo "Check requirements function exits with error $ret0. Exiting ..."
+				echo -e "${Red}Check requirements function exits with error $ret0. Exiting ...${Clear}"
+				break
 			fi
 			#iCheck=1
 			;;
@@ -206,18 +213,20 @@ while true; do
 			Installation
 			ret0=$?
 			if [ $ret0 -ne 0 ]; then
-				echo "FERSlib and Janus installation exits with error $ret0. Exiting ..."
+				echo -e "${Red}FERSlib and Janus installation exits with error $ret0. Exiting ...${Clear}"
+				break
 			fi
 			#iInstall=1
 			;;
-	
+
 		3)
 			echo "Configure USB permission rules selected"
 			CfgUSB
 			ret0=$?
 			if [ $ret0 -ne 0 ]; then
-				echo "Configure USB permission rules exits with error $ret0. Exiting ..."
-			fi	
+				echo -e "${Red}Configure USB permission rules exits with error $ret0. Exiting ...${Clear}"
+				break
+			fi
 			#iSetRule=1
 			;;
 		q|Q)
@@ -266,7 +275,7 @@ done
 	
 #if [ $name != "Debian" ] && [ $name != "Fedora" ] && [ $name != "Ubuntu" ] && [ $name != "RedHat" ]; then
 #	echo -e "${Yellow}Linux distribution ${name} is not supported by Janus Installer"
-#	echo
+	# echo 
 #	echo
 #	show_help
 #	# echo "Please install the following packages before compiling Janus:"

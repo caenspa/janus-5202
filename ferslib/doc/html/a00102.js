@@ -1,19 +1,15 @@
 var a00102 =
 [
-    [ "Library info", "a00103.html", "a00103" ],
-    [ "Messaging and errors", "a00104.html", "a00104" ],
-    [ "RawData Saving/Loading", "a00105.html", "a00105" ],
-    [ "Open/Close", "a00106.html", "a00106" ],
-    [ "Read/Write registers", "a00107.html", "a00107" ],
-    [ "Pedestal", "a00108.html", "a00108" ],
-    [ "Board info", "a00109.html", "a00109" ],
-    [ "Read sensors temperature", "a00110.html", "a00110" ],
-    [ "High Voltage control", "a00111.html", "a00111" ],
-    [ "FERS configuration", "a00112.html", "a00112" ],
-    [ "Data readout", "a00113.html", "a00113" ],
-    [ "Firmware upgrade", "a00114.html", "a00114" ],
-    [ "A5256 adapter", "a00115.html", "a00115" ],
-    [ "FERS_DumpBoardRegister", "a00102.html#ga865188e68259131b1380ee498dfc1214", null ],
-    [ "FERS_DumpCfgSaved", "a00102.html#gae6ca7e8798eb46331b4a7304723acc44", null ],
-    [ "FERS_DisableThrCalib", "a00102.html#ga336b70580c4e9abd6f42d5b5f71502e4", null ]
+    [ "A5256_CH0_POSITIVE", "a00102.html#ga45ee57f03b88e5eeb83030da20a70e16", null ],
+    [ "A5256_CH0_NEGATIVE", "a00102.html#ga32eb54b2ac8a33ed8d4ebc80f1be4d5f", null ],
+    [ "A5256_CH0_DUAL", "a00102.html#ga936789237cd3cbbdf666776351ce9864", null ],
+    [ "ADAPTER_NONE", "a00102.html#ga9526b983fa6940d208553aae6e8bb11c", null ],
+    [ "ADAPTER_A5255", "a00102.html#gabee7c646315aaf8a6a11b646de67ebec", null ],
+    [ "ADAPTER_A5256", "a00102.html#ga752b57c2d19a35d312b1de8de44b2157", null ],
+    [ "ADAPTER_A5256_REV0_POS", "a00102.html#gab71dea992788ec42dd8b94f8ea6140bc", null ],
+    [ "ADAPTER_A5256_REV0_NEG", "a00102.html#ga5f408440224159cc88dfd39eb271a932", null ],
+    [ "NC", "a00102.html#ga1fa2460e32327ade49189c95740bc1b5", null ],
+    [ "A5256_DAC_LSB", "a00102.html#ga6c2876a9609215113a75cb76e6786149", null ],
+    [ "A5256_mV_to_DAC", "a00102.html#ga39bcae8bae49acd7cc4014f20abaf988", null ],
+    [ "A5256_DAC_to_mV", "a00102.html#ga5ee8ba218977a8dfb28c549e3d32f841", null ]
 ];

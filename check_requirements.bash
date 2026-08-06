@@ -32,6 +32,9 @@ function map_package_name() {
 		libusb:debian|libusb:ubuntu) echo "libusb-1.0-0-dev" ;;
 		libusb:fedora|libusb:centos|libusb:rhel|libusb:almalinux|libusb:rocky) echo "libusbx-devel" ;;
 
+		# ---- usbutils ----
+		usbutils:*) echo "usbutils" ;;
+
 		# ---- gnuplot ----
 		gnuplot:debian|gnuplot:ubuntu) echo "gnuplot" ;;
 		gnuplot:fedora) echo "gnuplot-wx" ;;
@@ -583,10 +586,10 @@ if [ $iMissing -gt 0 ]; then
 						res=$?
 						if [ $res -eq 0 ]; then iMissing=$((iMissing-1)) iLibusb=1; fi
 					fi
-					if [ $iLusb -eq 0 ]; then
-						installPackage iLusb $mDistro
+					if [ $iLsusb -eq 0 ]; then
+						installPackage usbutils $mDistro
 						res=$?
-						if [ $res -eq 0 ]; then iMissing=$((iMissing-1)); iLusb=1; fi
+						if [ $res -eq 0 ]; then iMissing=$((iMissing-1)); iLsusb=1; fi
 					fi
 					if [ $iPkgconf -eq 0 ]; then 
 						installPackage pkgconf $mDistro					

@@ -1,8 +1,7 @@
 var a00118 =
 [
-    [ "FERS_FindMemThrDest", "a00118.html#ga7b1d8091aec67edd5a96957ae120112e", null ],
-    [ "FERS_ReadThrCalib", "a00118.html#ga355db160368b7f257e9049e0d507c610", null ],
-    [ "FERS_Set_DiscrThreshold", "a00118.html#ga225cd3a6d9c053a7db6221b6def2507f", null ],
-    [ "FERS_CalibThresholdOffset", "a00118.html#ga30422e3e8784d6cb91f2d4ec247cc682", null ],
-    [ "FERS_WriteThrCalib", "a00118.html#gabea8ec5d7fcc6f882fd93700c492cdb5", null ]
+    [ "FERS_ChIndex_ada2tdc", "a00118.html#ga337256edb5ac018f3c98962cfb727e6b", null ],
+    [ "FERS_ChIndex_tdc2ada", "a00118.html#gaff1feb6e31e4d742b6903fdebc179a10", null ],
+    [ "FERS_AdapterNch", "a00118.html#ga7cf113e953eb8b6624fed4c71d27c20d", null ],
+    [ "FERS_ChMask_ada2tdc", "a00118.html#ga295b3a6756c24b1c508943e49157d8d7", null ]
 ];

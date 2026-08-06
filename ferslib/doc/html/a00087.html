@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -181,13 +181,32 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:ga48509c7e9401bbe331dc77f2add2daa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Service event Modes.  <a href="#ga48509c7e9401bbe331dc77f2add2daa8">More...</a><br /></td></tr>
 <tr class="separator:ga48509c7e9401bbe331dc77f2add2daa8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga96f88575dab2e7179e25f0afa4fff8ac" id="r_ga96f88575dab2e7179e25f0afa4fff8ac"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga96f88575dab2e7179e25f0afa4fff8ac">FERSLIB_StartMode</a> { <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca583edab481e19244d7e2100d1ab5d04c">STARTRUN_ASYNC</a> = 0
-, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8acaa81a1f67e8a9220e27300613c64d77b3">STARTRUN_CHAIN_T0</a> = 1
-, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca79de8a583d74fafddec9d7d806a11c80">STARTRUN_CHAIN_T1</a> = 2
-, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8">STARTRUN_TDL</a> = 3
+<tr class="memitem:ga96f88575dab2e7179e25f0afa4fff8ac" id="r_ga96f88575dab2e7179e25f0afa4fff8ac"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga96f88575dab2e7179e25f0afa4fff8ac">FERSLIB_StartMode</a> { <br />
+&#160;&#160;<a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca583edab481e19244d7e2100d1ab5d04c">STARTRUN_ASYNC</a> = 0
+, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8">STARTRUN_TDL</a> = 0x11
+, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8acaad7045abd4aa0349424c1faa4a2fda29">STARTRUN_TDL_EXTRUN</a> = 0x12
+, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca3235a822b235039032e41eb0e4918cfb">STARTRUN_TDL_EXTRUN_EXTCLK</a> = 0x13
+, <br />
+&#160;&#160;<a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca0d2a7d508b3d5818f07b56df59b85c7b">STARTRUN_TDL_EXTCLK</a> = 0x14
+, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca16c454548b79ee9b22d7520e460aa5d3">STARTRUN_TDL_GPS</a> = 0x16
+, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8acaa81a1f67e8a9220e27300613c64d77b3">STARTRUN_CHAIN_T0</a> = 4
+, <a class="el" href="#gga96f88575dab2e7179e25f0afa4fff8aca79de8a583d74fafddec9d7d806a11c80">STARTRUN_CHAIN_T1</a> = 5
+<br />
  }</td></tr>
 <tr class="memdesc:ga96f88575dab2e7179e25f0afa4fff8ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start/Stop modes.  <a href="#ga96f88575dab2e7179e25f0afa4fff8ac">More...</a><br /></td></tr>
 <tr class="separator:ga96f88575dab2e7179e25f0afa4fff8ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga27a27c0a2a6acebe277ee26f38a46e2f" id="r_ga27a27c0a2a6acebe277ee26f38a46e2f"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga27a27c0a2a6acebe277ee26f38a46e2f">FERSLIB_ExtRunSource</a> { <br />
+&#160;&#160;<a class="el" href="#gga27a27c0a2a6acebe277ee26f38a46e2fa464b7280bb44252a70ac995c158a2a72">EXTRUN_SYNCIN</a> = 0x6
+, <a class="el" href="#gga27a27c0a2a6acebe277ee26f38a46e2faabb8790375636a08e9768b65f0398012">EXTRUN_LEMORA</a> = 0x2
+, <a class="el" href="#gga27a27c0a2a6acebe277ee26f38a46e2fab7fd9cf55e53610a10cd5fe429aeebc1">EXTRUN_LEMORB</a> = 0x3
+, <a class="el" href="#gga27a27c0a2a6acebe277ee26f38a46e2fae2cc0274bbb0480d4f0bb3a6e342264d">EXTRUN_LEMOFA</a> = 0x0
+, <br />
+&#160;&#160;<a class="el" href="#gga27a27c0a2a6acebe277ee26f38a46e2fa878e4a38073f3d9576442b64144ae83d">EXTRUN_LEMOFB</a> = 0x1
+, <a class="el" href="#gga27a27c0a2a6acebe277ee26f38a46e2fa2e9cf22dceb3d4190ed6d25a7474a7d1">EXTRUN_GPS</a> = 0xE
+<br />
+ }</td></tr>
+<tr class="memdesc:ga27a27c0a2a6acebe277ee26f38a46e2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">External source for start run signal.  <a href="#ga27a27c0a2a6acebe277ee26f38a46e2f">More...</a><br /></td></tr>
+<tr class="separator:ga27a27c0a2a6acebe277ee26f38a46e2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga67e42f15a165bf66e22c96dce00f3adf" id="r_ga67e42f15a165bf66e22c96dce00f3adf"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga67e42f15a165bf66e22c96dce00f3adf">FERSLIB_GlitchFilterModes</a> { <a class="el" href="#gga67e42f15a165bf66e22c96dce00f3adfabae85a143e9e7cfc402a68d1475f8ea7">GLITCHFILTERMODE_DISABLED</a> = 0
 , <a class="el" href="#gga67e42f15a165bf66e22c96dce00f3adfa41e5a332b3c64d3a928c5f41ada8128c">GLITCHFILTERMODE_TRAILING</a> = 1
 , <a class="el" href="#gga67e42f15a165bf66e22c96dce00f3adfa3d5b0c786181fc3ebfd8aba258d7feab">GLITCHFILTERMODE_LEADING</a> = 2
@@ -225,7 +244,7 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="gga51182fbc2e1bb42e3be4f2bdbcb32698a876898310874a1a3a36d9de1c85a4f5e" name="gga51182fbc2e1bb42e3be4f2bdbcb32698a876898310874a1a3a36d9de1c85a4f5e"></a>RXSTATUS_EMPTYING&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00169">169</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00173">173</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -255,7 +274,7 @@ Enumerations</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00180">180</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00184">184</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -332,7 +351,7 @@ Enumerations</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00192">192</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00196">196</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -358,7 +377,7 @@ Enumerations</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00265">265</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00269">269</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -384,7 +403,7 @@ Enumerations</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00275">275</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00279">279</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -404,15 +423,54 @@ Enumerations</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca583edab481e19244d7e2100d1ab5d04c" name="gga96f88575dab2e7179e25f0afa4fff8aca583edab481e19244d7e2100d1ab5d04c"></a>STARTRUN_ASYNC&#160;</td><td class="fielddoc"><p>Run start sent to each board individually </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8" name="gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8"></a>STARTRUN_TDL&#160;</td><td class="fielddoc"><p>Run start sent thorugh concentrator to all its board in sync and eventually propagate to cnc slaves </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8acaad7045abd4aa0349424c1faa4a2fda29" name="gga96f88575dab2e7179e25f0afa4fff8acaad7045abd4aa0349424c1faa4a2fda29"></a>STARTRUN_TDL_EXTRUN&#160;</td><td class="fielddoc"><p>Run start sent from external source (e.g. CNC LEMO) and eventually propagate to cnc slaves. The system is armed </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca3235a822b235039032e41eb0e4918cfb" name="gga96f88575dab2e7179e25f0afa4fff8aca3235a822b235039032e41eb0e4918cfb"></a>STARTRUN_TDL_EXTRUN_EXTCLK&#160;</td><td class="fielddoc"><p>Run start sent from external source, same for the cnc clock </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca0d2a7d508b3d5818f07b56df59b85c7b" name="gga96f88575dab2e7179e25f0afa4fff8aca0d2a7d508b3d5818f07b56df59b85c7b"></a>STARTRUN_TDL_EXTCLK&#160;</td><td class="fielddoc"><p>Run start sent to through concentrator, concentrator clock from external source </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca16c454548b79ee9b22d7520e460aa5d3" name="gga96f88575dab2e7179e25f0afa4fff8aca16c454548b79ee9b22d7520e460aa5d3"></a>STARTRUN_TDL_GPS&#160;</td><td class="fielddoc"><p>Run start sent from GPS PPS signal </p>
+</td></tr>
 <tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8acaa81a1f67e8a9220e27300613c64d77b3" name="gga96f88575dab2e7179e25f0afa4fff8acaa81a1f67e8a9220e27300613c64d77b3"></a>STARTRUN_CHAIN_T0&#160;</td><td class="fielddoc"><p>Run start sent to board 0 and propagate in daisy chain through T0-out/T0-in </p>
 </td></tr>
 <tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca79de8a583d74fafddec9d7d806a11c80" name="gga96f88575dab2e7179e25f0afa4fff8aca79de8a583d74fafddec9d7d806a11c80"></a>STARTRUN_CHAIN_T1&#160;</td><td class="fielddoc"><p>Run start sent to board 0 and propagate in daisy chain through T1-out-T1-in </p>
 </td></tr>
-<tr><td class="fieldname"><a id="gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8" name="gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8"></a>STARTRUN_TDL&#160;</td><td class="fielddoc"><p>Run start sent thorugh concentrator to all board in sync </p>
-</td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00346">346</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00362">362</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="ga27a27c0a2a6acebe277ee26f38a46e2f" name="ga27a27c0a2a6acebe277ee26f38a46e2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga27a27c0a2a6acebe277ee26f38a46e2f">&#9670;&#160;</a></span>FERSLIB_ExtRunSource</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#ga27a27c0a2a6acebe277ee26f38a46e2f">FERSLIB_ExtRunSource</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>External source for start run signal. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga27a27c0a2a6acebe277ee26f38a46e2fa464b7280bb44252a70ac995c158a2a72" name="gga27a27c0a2a6acebe277ee26f38a46e2fa464b7280bb44252a70ac995c158a2a72"></a>EXTRUN_SYNCIN&#160;</td><td class="fielddoc"><p>Start run signal from CNC SyncIn </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga27a27c0a2a6acebe277ee26f38a46e2faabb8790375636a08e9768b65f0398012" name="gga27a27c0a2a6acebe277ee26f38a46e2faabb8790375636a08e9768b65f0398012"></a>EXTRUN_LEMORA&#160;</td><td class="fielddoc"><p>Start run signal from CNC LEMO RA </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga27a27c0a2a6acebe277ee26f38a46e2fab7fd9cf55e53610a10cd5fe429aeebc1" name="gga27a27c0a2a6acebe277ee26f38a46e2fab7fd9cf55e53610a10cd5fe429aeebc1"></a>EXTRUN_LEMORB&#160;</td><td class="fielddoc"><p>Start run signal from CNC LEMO RB </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga27a27c0a2a6acebe277ee26f38a46e2fae2cc0274bbb0480d4f0bb3a6e342264d" name="gga27a27c0a2a6acebe277ee26f38a46e2fae2cc0274bbb0480d4f0bb3a6e342264d"></a>EXTRUN_LEMOFA&#160;</td><td class="fielddoc"><p>Start run signal from CNC LEMO FA </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga27a27c0a2a6acebe277ee26f38a46e2fa878e4a38073f3d9576442b64144ae83d" name="gga27a27c0a2a6acebe277ee26f38a46e2fa878e4a38073f3d9576442b64144ae83d"></a>EXTRUN_LEMOFB&#160;</td><td class="fielddoc"><p>Start run signal from CNC LEMO FB </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga27a27c0a2a6acebe277ee26f38a46e2fa2e9cf22dceb3d4190ed6d25a7474a7d1" name="gga27a27c0a2a6acebe277ee26f38a46e2fa2e9cf22dceb3d4190ed6d25a7474a7d1"></a>EXTRUN_GPS&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00378">378</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -436,7 +494,7 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="gga67e42f15a165bf66e22c96dce00f3adfa0313a770664a3985ec29d440353a44d9" name="gga67e42f15a165bf66e22c96dce00f3adfa0313a770664a3985ec29d440353a44d9"></a>GLITCHFILTERMODE_BOTH&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00382">382</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00417">417</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -459,7 +517,7 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="gga00bd6a3f01ec3b9d87418bdaa0e457bea0100f1fa7c86198a23f9ee02a0f0fd74" name="gga00bd6a3f01ec3b9d87418bdaa0e457bea0100f1fa7c86198a23f9ee02a0f0fd74"></a>HRCLK_FAN_OUT&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00394">394</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00429">429</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -468,7 +526,7 @@ Enumerations</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

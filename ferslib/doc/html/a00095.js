@@ -1,8 +1,5 @@
 var a00095 =
 [
-    [ "MEASMODE_LEAD_ONLY", "a00095.html#ga433e2ca3a03be4ecdd49a992f9d911c6", null ],
-    [ "MEASMODE_LEAD_TRAIL", "a00095.html#ga1552e948c21f1dbbe8d99171a66ddd7e", null ],
-    [ "MEASMODE_LEAD_TOT8", "a00095.html#gaf8831e66c96ef1941d70202e66b8caa9", null ],
-    [ "MEASMODE_LEAD_TOT11", "a00095.html#ga345654fb24d69e86594c4ba56fbb2fab", null ],
-    [ "MEASMODE_OWLT", "a00095.html#ga8685405a864c9694f333a5273be0cddf", null ]
+    [ "TDC_XROC_CLK_PERIOD", "a00095.html#ga5766f8b0b66dbcf4c98995312382d947", null ],
+    [ "TDC_XROC_LSB_ps", "a00095.html#ga4f0444c3602faf131e495ac5961f82cd", null ]
 ];

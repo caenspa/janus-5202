@@ -9,5 +9,6 @@ var a00090 =
     [ "DBLOG_LL_READDUMP", "a00090.html#ga2e9c246d1d4831b25499bde4ee1b6fa1", null ],
     [ "DBLOG_PARAMS", "a00090.html#ga0ae5c0a4730f2e18b4b383cf5c468b94", null ],
     [ "DBLOG_CONFIG", "a00090.html#gaf2d127c5c3845145468b3819d459450c", null ],
+    [ "DBLOG_WRITEREG", "a00090.html#ga0ecd9f8eee4b9511b8381dda28446613", null ],
     [ "ENABLE_FERSLIB_LOGMSG", "a00090.html#ga48b78a460bc070f9a06845cc0b2cccc0", null ]
 ];

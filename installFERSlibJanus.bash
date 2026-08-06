@@ -36,7 +36,17 @@ cd ferslib
 #	echo "Do you want to overwrite the installation?"
 #fi
 
-libpath=`pwd`/local
+myDir=$(pwd)
+BAD_CHARS=$(echo "$myDir" | sed 's|[A-Za-z0-9._/@-]||g')
+
+if [ -n "$BAD_CHARS" ]; then
+	echo -e "${Red}Error: Unsafe character(s) detected in $myDir"
+	echo -e "Unsafe characters: $BAD_CHARS${Clear}"
+	echo
+	exit 3
+fi
+
+libpath=$(pwd)/local
 ./configure --prefix=$libpath
 res0=$?
 make

@@ -104,7 +104,7 @@ int main(int argc, char* argv[])
     uint8_t next_p = 1;
     uint8_t force_ns = 0;
     std::streampos begin, end, mb;
-    std::streamoff totsize, read_size;
+    std::streamoff totsize, read_size, evts_size;
     int8_t res = 0;
 
     std::vector<std::string> filenames;
@@ -151,6 +151,7 @@ int main(int argc, char* argv[])
     }
 
     //// For debug purpose only
+    //filenames.push_back("Run25_list_TimeCStop.dat");
     //filenames.push_back("C:\\Users\\dninci\\Downloads\\dat.dat"); //\\Run4_list.dat");
     //force_ns = 1;
 
@@ -178,7 +179,7 @@ int main(int argc, char* argv[])
             if (!fname_token.empty()) {
                 // Create new string till the SubRun number
                 for (int j = 0; j < fname_token.size() - 2; ++j) {
-                    new_fname += new_fname + fname_token.at(j) + ".";
+                    new_fname += fname_token.at(j) + ".";   
                 }
             } else {
                 std::cout << "File " << filenames.at(i) << " cannot be tagged as part of subrun files.\n";
@@ -239,24 +240,26 @@ int main(int argc, char* argv[])
                 mdata.ComputeBinfileSizeFERS(to_convert);
             }
 
-            totsize = mdata.GetEventsSize();
-            read_size = mdata.GetEventsBegin(); // These two values are computed in ComputeBinfileSizeFERS
-            uint64_t onepercent = (uint64_t)(totsize / 100.);
+			totsize = mdata.GetFileSize();
+            evts_size = mdata.GetEventsSize();
+            read_size = 0;
+
+            uint64_t onepercent = (uint64_t)(evts_size / 100.);
             std::cout << "File Size: " << totsize << " Bytes\n";
 
-            while (!to_convert.eof() && read_size < totsize) { // It is possible to save each event in a queue or a vector
+            while (!to_convert.eof() && read_size < evts_size) { // It is possible to save each event in a queue or a vector
                 mdata.ReadTmpEvtFERS(to_convert);
                 mdata.WriteTmpEvtFERS(f_converted);
 
                 mb = to_convert.tellg();
-                read_size = mb - begin;
+                read_size = mb - mdata.GetEventsBegin();
                 if ((uint32_t)read_size > next_p * onepercent) {
-                    std::cout << "\r" << "---> Processing: " << read_size << "/" << totsize << "(" << 100 * (read_size) / totsize << "%)" << std::flush;    // DNIN: Why it does not flush with > 1 file?
+                    std::cout << "\r" << "---> Processing: " << read_size << "/" << evts_size << "(" << 100 * (read_size) / evts_size << "%)" << std::flush;    // DNIN: Why it does not flush with > 1 file?
                     ++next_p;
                 }
             }
 
-            std::cout << "\r" << "---> Processing: " << totsize << "/" << totsize << " (" << 100 << "%)\n" << std::flush;
+            std::cout << "\r" << "---> Processing: " << evts_size << "/" << evts_size << " (" << 100 << "%)\n" << std::flush;
             std::cout << "File " << filenames.at(i) << " converted to " << csv_file_name << " \n" << std::endl;
 
             to_convert.close();

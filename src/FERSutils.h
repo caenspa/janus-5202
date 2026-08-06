@@ -48,5 +48,7 @@ int AcquirePedestals(int handle, uint16_t *pedestalLG, uint16_t *pedestalHG);
 int ScanThreshold(int handle);
 int ScanHoldDelay(int handle);
 
+// Other utilities
+int compare_version(const char* v1, const char* v2);
 
 #endif

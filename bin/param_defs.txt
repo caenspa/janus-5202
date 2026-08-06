@@ -32,11 +32,22 @@ EnableTempFeedback				0					g	 	b		# Enable Vbias Temperature Feedback
 #---------------------------------------------------------------------------------------
 [RunCtrl]
 #---------------------------------------------------------------------------------------
-StartRunMode					ASYNC				g		c		# Start of Run mode 
+StartRunMode						ASYNC				g		c		# Start of Run mode 
 	- ASYNC
+	- TDL
+	- TDL_EXTRUN
+	- TDL_GPS
 	- CHAIN_T0
 	- CHAIN_T1
-	- TDL
+
+ExtRunSource					SYNC-IN				g		c		# External source for Start Run signal of the DT5215 master
+	- SYNC-IN
+	- LEMO_RA
+	- LEMO_RB
+	- LEMO_FA
+	- LEMO_FB
+
+GPSTimeUTC						"2030-06-20 9:10:15"					g		s		# GPS Time in UTC format ISO 8601 (YYYY-MM-DD HH:MM:SS) to be used for the start run signal
 
 StopRunMode						MANUAL				g		c		# Run Stop Mode
 	- MANUAL
@@ -138,9 +149,9 @@ TriggerLogic					OR64				g		c		# Trigger Logic (Combinatorial network with 64 se
 	- OR64
 	- AND2_OR32
 	- OR32_AND2
+	- OR16_AND4
 	- MAJ64
 	- MAJ32_AND2
-	- OR_QUAD
 	
 Tlogic_Width					"0 ns"				g		du		# TriggerLogic output width (0=linear)
 
@@ -156,9 +167,9 @@ TrefSource						T0-IN				g		c		# Tref source for timing mode (common start/stop)
 	- PTRG
 	- TLOGIC
 
-TrefWindow						"100 ns"			g		du		# Tref window (gate) in timing mode (common start/stop)
+TrefWindow						"100 ns"			g		du		# Tref window (gate) in timing mode (common start/stop). Sampled in 8 ns steps
 
-TrefDelay						"0 ns"				g		du		# Tref delay in timing mode (can be negative)
+TrefDelay						"0 ns"				g		du		# Tref delay in timing mode (can be negative). Sampled in 8 ns steps
 
 T0_Out							T-OR				g		c		# T0_Out assignment
 	- T0-IN
@@ -348,7 +359,7 @@ DigitalProbe1					OFF					g		c		# Select the signal connected to the digital pro
 	- T_OR
 	- Q_OR
 
-ProbeChannel1					0					g		d		# Select the channel connected to the analog and digital probes1. Channels 32-63
+ProbeChannel1					32					g		d		# Select the channel connected to the analog and digital probes1. Channels 32-63
 
 _BLANK 							-					-		-
 

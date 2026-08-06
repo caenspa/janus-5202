@@ -27,7 +27,7 @@ A. SYSTEM REQUIREMENTS
     - Python 3.8 or higher (for development or debugging purposes)
     - Tkinter
     - Pillow (with Tkinter support)
-    - Visual C++ runtime libraries
+	- Visual C++ runtime libraries
 
   - **On Linux**:
     - g++ with C++17 support
@@ -38,8 +38,7 @@ A. SYSTEM REQUIREMENTS
     - Python 3.8 or higher
     - Tkinter
     - Pillow (with Tkinter support)
-    - Superuser privileges to run `sudo` for missing packages
-
+	- Superuser permissions to run `sudo` for missing package and USB rule
 
 B. INSTALLATION
 ----------------
@@ -54,14 +53,6 @@ B. INSTALLATION
         Run `JanusC.exe`
 
 ### Linux:
-*********************************************************************************************
-**Note**: Janus self-installation is fully supported only on Ubuntu and Fedora distributions.
-For other distributions, the check_requirements function only verifies missing packages and 
-does not guarantee the automatic installation of all required dependencies. 
-If all the requirements are satisfied, you can run the full installation (option 1) or perform 
-each installation step individually.
-*********************************************************************************************
-
  1. **Installation**:
 	./Janus_Install.bash
     - The installation wizard provides four options:
@@ -75,7 +66,7 @@ each installation step individually.
 	     (Available on all Linux platform)
 	  3. Configure USB permission rules  
 	     (Available on all Linux platform. This option may require sudo privileges)
-
+     
  2. **Run**:
     - **For GUI mode**:
         cd gui

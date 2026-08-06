@@ -26,26 +26,26 @@ var NAVTREE =
 [
   [ "CAEN FERS Library", "index.html", [
     [ "Introduction", "index.html", "index" ],
-    [ "Changelog", "a00403.html", null ],
-    [ "Installation", "a00404.html", [
-      [ "Windows", "a00404.html#autotoc_md0", null ],
-      [ "Linux", "a00404.html#autotoc_md1", null ]
+    [ "Changelog", "a00420.html", null ],
+    [ "Installation", "a00421.html", [
+      [ "Windows", "a00421.html#autotoc_md0", null ],
+      [ "Linux", "a00421.html#autotoc_md1", null ]
     ] ],
-    [ "Software development", "a00405.html", [
-      [ "Compile your project", "a00405.html#autotoc_md7", [
-        [ "Header", "a00405.html#autotoc_md8", null ],
-        [ "Shared library", "a00405.html#autotoc_md9", [
-          [ "Windows", "a00405.html#autotoc_md10", null ],
-          [ "Linux", "a00405.html#autotoc_md11", null ]
+    [ "Software development", "a00422.html", [
+      [ "Compile your project", "a00422.html#autotoc_md7", [
+        [ "Header", "a00422.html#autotoc_md8", null ],
+        [ "Shared library", "a00422.html#autotoc_md9", [
+          [ "Windows", "a00422.html#autotoc_md10", null ],
+          [ "Linux", "a00422.html#autotoc_md11", null ]
         ] ]
       ] ],
-      [ "Develop your software", "a00405.html#autotoc_md12", [
-        [ "Connect to device", "a00405.html#connect", [
-          [ "Log", "a00405.html#FERSlibLog", null ],
-          [ "Configure", "a00405.html#autotoc_md13", null ],
-          [ "Data acquisition", "a00405.html#autotoc_md14", null ]
+      [ "Develop your software", "a00422.html#autotoc_md12", [
+        [ "Connect to device", "a00422.html#connect", [
+          [ "Log", "a00422.html#FERSlibLog", null ],
+          [ "Configure", "a00422.html#autotoc_md13", null ],
+          [ "Data acquisition", "a00422.html#autotoc_md14", null ]
         ] ],
-        [ "Check last error", "a00405.html#autotoc_md15", null ]
+        [ "Check last error", "a00422.html#autotoc_md15", null ]
       ] ]
     ] ],
     [ "Topics", "topics.html", "topics" ],
@@ -74,11 +74,11 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "a00056.html",
-"a00071.html#aa2c22d21c4e5bd16d41c5314fdd0ca6b",
-"a00089.html#ga3d1a6e6c4743fb896c7d82497c71d0f6",
-"a00134.html#a7bab95d610c3514c388bfd04aba1996a",
-"a00186.html#a06a025f2a0b72384efb7b82bd2253c7d",
-"functions_v.html"
+"a00068_source.html",
+"a00087.html#ga27a27c0a2a6acebe277ee26f38a46e2f",
+"a00110.html#ga6d1becdd8b093a7e3081101ddbffecdb",
+"a00179.html#a243eeb13e50a20aaad66f3a4398f3078",
+"a00203.html#a7126499f8383cae7dde0e575cef42a6b"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -5,7 +5,46 @@
 *************************************************************************************************************************
 
 -------------------------------------------------------------------------------------------------------------------------
-Release 4.3.0 - 23/12/2025
+Release 5.0.1 - 21/07/2026
+-------------------------------------------------------------------------------------------------------------------------
+- Bug fix for macro parsing
+
+-------------------------------------------------------------------------------------------------------------------------
+Release 5.0.0 - 13/07/2026
+-------------------------------------------------------------------------------------------------------------------------
+- Updated FERSlib to version 2: introduced support for synchronization between multiple concentrators and with an external master unit
+- Added options to StartRunMode and parameters to manage the concentrator synchronization options
+- Added message to notify if the board is in TDL debug Mode (starting from FW rev 8.0)
+- Updated TDL initialization procedure
+- Added information on Master/Slave status of concentrators and on HV module (A7585D) firmware version during opening process
+- Set minimum number of points for mean computation in HoldDelay Scan
+- Added generic I2C support
+- Added Janus path check during installation in Linux platform
+- Added DateCalendar.py to manage GPS start time settings
+- Added Restarting Janus state when Janus restarts after a parameter change in Janus_Config.txt file
+- Increased to 32 the max number of boards handled by GUI
+- Added support for enabling HV on all boards simultaneously
+- Added A7585 module FW revision in RunInfo file
+- Fixed and improved readout error handling in the GUI
+- Disalbed RunNumber spinbox during acquisition
+- Added an HV OFF message for voltages below 30% of Vset
+- Improved Tcl/Tk compatibility for variable trace handling
+- Added automatic saving of the RunInfo file with the Raw Data
+- Removed WAVEFORM acquisition mode in GUI basic mode
+- Disabled output files saving when WAVEFORM acquisition mode is selected
+- Improved handling of empty fields in the GUI
+- Minor fixes in GUI pop-up notification
+- Bug fix in HV monitor for console mode
+- Bug fix in messages shown in the GUI message box dialog
+- Bug fix in plot update when changing the displayed channel while data acquisition is stopped
+- Bug fix in readout error handling from the GUI
+- Bug fix in offline mode for reprocessing data acquired over USB
+- Bug fix in reading RunVars with GUI
+- Bug fix in setting new parameter value from JanusC to GUI
+- Bug fix in parameters loading for Hold Delay and Threshold scan in GUI
+
+-------------------------------------------------------------------------------------------------------------------------
+Release 4.3.0 - 14/01/2026
 -------------------------------------------------------------------------------------------------------------------------
 - Updated output list file to version 3.4 adding the Tref timestamp in SpectTiming mode and the per-event channel count 
   (number of channels containing data and written to the event) in all acquisition modes
@@ -17,7 +56,7 @@ Release 4.3.0 - 23/12/2025
 - Added the RunTimeCmd 'n' to change the run number in console mode
 - Enable statistics updates even when the Statistics tab is not in focus
 - Fixed typos in ASCII and CSV output headers
-- Updated BinToCsv for compatibility with Janus list file version 3.4.
+- Updated BinToCsv for compatibility with Janus list file version 3.4
 - Improved Janus installation on Linux platforms
 - Minor bug fixes in BinToCsv
 - Bug fix when Janus closes with boards still connected

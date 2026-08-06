@@ -95,6 +95,7 @@ typedef struct Demo_t {
     char brd_path[16][500];
     int num_brd;
     int acq_status;
+    int sync_mode;
     int Quit;
     int EHistoNbin;
     int ToAHistoNbin;
@@ -116,7 +117,7 @@ uint32_t StatusReg[FERSLIB_MAX_NBRD];	// Acquisition Status Register
 float BrdTemp[FERSLIB_MAX_NBRD][4];
 uint64_t CurrentTime, PrevKbTime, PrevRateTime, ElapsedTime, StartTime, StopTime;
 Stats_t stats;
-ServEvent_t sEvt[FERSLIB_MAX_NBRD];
+ServEvent5202_t sEvt[FERSLIB_MAX_NBRD];
 /*************************************************************/
 
 
@@ -258,7 +259,7 @@ int ParseCfgFile(FILE* f_ini, Demo_t* cfg, int mode) {
     int ret = 0;
     int brd_l = 0;
     int brd_h = 0;
-    char tstr[1000], str1[1000], *tparval, *parname, *token;
+    char tstr[1000], str1[1000], * tparval, * parname, * token;
     char* parval;
 
     //int brd2 = -1, ch2 = -1;  // target board/ch defined as Section ([BOARD b] [CHANNEL ch])
@@ -291,7 +292,7 @@ int ParseCfgFile(FILE* f_ini, Demo_t* cfg, int mode) {
             brd_h = (cfg->num_brd > 0) ? cfg->num_brd : 16;
         }
 
-         if (mode == PARSE_CONN) {
+        if (mode == PARSE_CONN) {
             if (strstr(tstr, "Open") != NULL) {
                 if (brd < 0 || brd >= FERSLIB_MAX_NBRD) {
                     printf("ERROR: Board index %d out of range\n", brd);
@@ -299,6 +300,16 @@ int ParseCfgFile(FILE* f_ini, Demo_t* cfg, int mode) {
                 }
                 sprintf(cfg->brd_path[brd], "%s", parval);
                 ++cfg->num_brd;
+            }
+            if (strstr(tstr, "StartRunMode") != NULL) {
+                sscanf(tstr, "%s", parval);
+                if (strstr(parval, "MANUAL") != NULL)				cfg->sync_mode = STARTRUN_ASYNC;  // keep "MANUAL" option for backward compatibility
+                else if (strstr(parval, "ASYNC") != NULL)			cfg->sync_mode = STARTRUN_ASYNC;
+                else if (strstr(parval, "CHAIN_T0") != NULL)		cfg->sync_mode = STARTRUN_CHAIN_T0;
+                else if (strstr(parval, "CHAIN_T1") != NULL)		cfg->sync_mode = STARTRUN_CHAIN_T1;
+                else if (strstr(parval, "TDL") != NULL)				cfg->sync_mode = STARTRUN_TDL;
+                else if (strstr(parval, "TDL_EXTRUN") != NULL)		cfg->sync_mode = STARTRUN_TDL_EXTRUN;
+                else if (strstr(parval, "TDL_GPS") != NULL)			cfg->sync_mode = STARTRUN_TDL_GPS;
             }
             if (strstr(tstr, "FiberDelayAdjust") != NULL) {
                 sscanf(tstr, "%s %s", str1, parval);
@@ -349,15 +360,15 @@ int ParseCfgFile(FILE* f_ini, Demo_t* cfg, int mode) {
             continue;
         } else if (mode == PARSE_CFG) {
             if (strstr(tstr, "Open") != NULL) continue;
-			if (strstr(tstr, "EHistoNbin") != NULL) {
-				sscanf(parval, "%d", &cfg->EHistoNbin);
+            if (strstr(tstr, "EHistoNbin") != NULL) {
+                sscanf(parval, "%d", &cfg->EHistoNbin);
                 if (cfg->EHistoNbin == 1) cfg->EHistoNbin = 1024;
                 if (cfg->EHistoNbin == 2) cfg->EHistoNbin = 2048;
                 if (cfg->EHistoNbin == 4) cfg->EHistoNbin = 4096;
                 if (cfg->EHistoNbin == 8) cfg->EHistoNbin = 8192;
-			}
+            }
             if (strstr(tstr, "ToAHistoNbin") != NULL) {
-				sscanf(parval, "%d", &cfg->ToAHistoNbin);
+                sscanf(parval, "%d", &cfg->ToAHistoNbin);
                 if (cfg->ToAHistoNbin == 1) cfg->ToAHistoNbin = 1024;
                 if (cfg->ToAHistoNbin == 2) cfg->ToAHistoNbin = 2048;
                 if (cfg->ToAHistoNbin == 4) cfg->ToAHistoNbin = 4096;
@@ -374,7 +385,7 @@ int ParseCfgFile(FILE* f_ini, Demo_t* cfg, int mode) {
                     ret = FERS_SetParam(handle[b], parname, parval);
                 }
             }
-		}
+        }
     }
     return ret;
 }
@@ -861,7 +872,9 @@ int main(int argc, char* argv[])
                 }
                 if (!FERS_TDLchainsInitialized(cnc_handle[cnc])) {
                     printf("Initializing TDL chains. This will take a few seconds...\n");
-                    ret = FERS_InitTDLchains(cnc_handle[cnc], this_cfg.FiberDelayAdjust[cnc]);
+                    //! [InitTDL]
+                    ret = FERS_EnumTDLchains(cnc_handle[cnc], this_cfg.FiberDelayAdjust[cnc]);
+                    //! [InitTDL]
                     if (ret != 0) {
                         printf("Failure in TDL chain init\n");
                         return FERSLIB_ERR_TDL_ERROR;
@@ -925,7 +938,10 @@ int main(int argc, char* argv[])
             return FERSLIB_ERR_GENERIC;
         }
     }
-
+    //! [SyncTDL]
+    if (FERS_CONNECTIONTYPE(handle[0]) == FERS_CONNECTIONTYPE_TDL)
+        FERS_SyncTDLchains(cnc_handle, this_cfg.sync_mode);  // To be changed according
+    //! [SyncTDL]
 
 LoadConfigFERS:
     printf("Reading configuration from file %s\n", cfg_file);
@@ -949,7 +965,7 @@ LoadConfigFERS:
 		//! [InitReadout]
         FERS_InitReadout(handle[b], 0, &a1);
 		//! [InitReadout]
-        memset(&sEvt[b], 0, sizeof(ServEvent_t));
+        memset(&sEvt[b], 0, sizeof(ServEvent5202_t));
     }
 
     this_cfg.EHistoNbin = 4096;   // 256 - 512 - 1024 - 2048 - 4096 - 8192
@@ -1095,8 +1111,8 @@ ConfigFERS:
                 } else if (dtq == DTQ_WAVE) { // 5202 Only and not implemented
                     WaveEvent_t* Ev;
                 } else if (dtq == DTQ_SERVICE) {
-                    ServEvent_t* Ev = (ServEvent_t*)Event;
-                    memcpy(&sEvt[b], Ev, sizeof(ServEvent_t));
+                    ServEvent5202_t* Ev = (ServEvent5202_t*)Event;
+                    memcpy(&sEvt[b], Ev, sizeof(ServEvent5202_t));
                     for (ch = 0; ch < FERSLIB_MAX_NCH_5202; ch++)
                         stats.ChTrgCnt[b][ch].cnt += Ev->ch_trg_cnt[ch];
 

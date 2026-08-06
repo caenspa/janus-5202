@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.13.2"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>CAEN FERS Library: Messaging and errors</title>
+<title>CAEN FERS Library: Library info</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -101,80 +101,63 @@ $(function(){initNavTree('a00104.html',''); initResizable(true); });
 <div class="header">
   <div class="summary">
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">Messaging and errors<div class="ingroups"><a class="el" href="a00102.html">API</a></div></div></div>
+  <div class="headertitle"><div class="title">Library info<div class="ingroups"><a class="el" href="a00103.html">API</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 <div class="dynheader">
-Collaboration diagram for Messaging and errors:</div>
+Collaboration diagram for Library info:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="a00104.svg" width="251" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="a00104.svg" width="190" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga2d10ae0890e921aa25a4363e8a3aea36" id="r_ga2d10ae0890e921aa25a4363e8a3aea36"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2d10ae0890e921aa25a4363e8a3aea36">FERS_LibMsg</a> (char *fmt,...)</td></tr>
-<tr class="memdesc:ga2d10ae0890e921aa25a4363e8a3aea36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write on FERSlib log file.  <br /></td></tr>
-<tr class="separator:ga2d10ae0890e921aa25a4363e8a3aea36"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga15a1040f0b17524bf68ca76ded3edcf6" id="r_ga15a1040f0b17524bf68ca76ded3edcf6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga15a1040f0b17524bf68ca76ded3edcf6">FERS_GetLastError</a> (char description[1024])</td></tr>
-<tr class="memdesc:ga15a1040f0b17524bf68ca76ded3edcf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last message error of library.  <br /></td></tr>
-<tr class="separator:ga15a1040f0b17524bf68ca76ded3edcf6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gae01dbc586317285988ba3f9d5938a183" id="r_gae01dbc586317285988ba3f9d5938a183"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae01dbc586317285988ba3f9d5938a183">FERS_GetLibReleaseNum</a> ()</td></tr>
+<tr class="memdesc:gae01dbc586317285988ba3f9d5938a183"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the release number of the library.  <br /></td></tr>
+<tr class="separator:gae01dbc586317285988ba3f9d5938a183"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga153a3ffffeeda1b4836155e6f025b48b" id="r_ga153a3ffffeeda1b4836155e6f025b48b"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga153a3ffffeeda1b4836155e6f025b48b">FERS_GetLibReleaseDate</a> ()</td></tr>
+<tr class="memdesc:ga153a3ffffeeda1b4836155e6f025b48b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the release date of the library.  <br /></td></tr>
+<tr class="separator:ga153a3ffffeeda1b4836155e6f025b48b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="ga2d10ae0890e921aa25a4363e8a3aea36" name="ga2d10ae0890e921aa25a4363e8a3aea36"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2d10ae0890e921aa25a4363e8a3aea36">&#9670;&#160;</a></span>FERS_LibMsg()</h2>
+<a id="gae01dbc586317285988ba3f9d5938a183" name="gae01dbc586317285988ba3f9d5938a183"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae01dbc586317285988ba3f9d5938a183">&#9670;&#160;</a></span>FERS_GetLibReleaseNum()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int FERS_LibMsg </td>
+          <td class="memname">char * FERS_GetLibReleaseNum </td>
           <td>(</td>
-          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>fmt</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>...</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Write on FERSlib log file. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">fmt</td><td>Message to dump on log </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">...</td><td>Arguments specifying data to print </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>0 </dd></dl>
+<p>Get the release number of the library. </p>
+<dl class="section return"><dt>Returns</dt><dd>FERSlib release number </dd></dl>
 
 </div>
 </div>
-<a id="ga15a1040f0b17524bf68ca76ded3edcf6" name="ga15a1040f0b17524bf68ca76ded3edcf6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga15a1040f0b17524bf68ca76ded3edcf6">&#9670;&#160;</a></span>FERS_GetLastError()</h2>
+<a id="ga153a3ffffeeda1b4836155e6f025b48b" name="ga153a3ffffeeda1b4836155e6f025b48b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga153a3ffffeeda1b4836155e6f025b48b">&#9670;&#160;</a></span>FERS_GetLibReleaseDate()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int FERS_GetLastError </td>
+          <td class="memname">char * FERS_GetLibReleaseDate </td>
           <td>(</td>
-          <td class="paramtype">char</td>          <td class="paramname"><span class="paramname"><em>description</em></span>[1024]</td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Get the last message error of library. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">description</td><td>Last error message written by library [max size 1024] </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>0 </dd></dl>
+<p>Get the release date of the library. </p>
+<dl class="section return"><dt>Returns</dt><dd>FERSlib release date </dd></dl>
 
 </div>
 </div>
@@ -183,7 +166,7 @@ Functions</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

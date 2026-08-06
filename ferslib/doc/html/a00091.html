@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -121,12 +121,12 @@ Macros</h2></td></tr>
 <tr class="separator:ga20024f4906e0e7c509ba59ea777d304c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gad509e476568fc1ed9669216abd050d14" id="r_gad509e476568fc1ed9669216abd050d14"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad509e476568fc1ed9669216abd050d14">ACQMODE_TIMING_CSTART</a>&#160;&#160;&#160;0x02</td></tr>
 <tr class="separator:gad509e476568fc1ed9669216abd050d14"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac85b21bd07dc54b47b078bc8d250425f" id="r_gac85b21bd07dc54b47b078bc8d250425f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac85b21bd07dc54b47b078bc8d250425f">ACQMODE_TIMING_GATED</a>&#160;&#160;&#160;0x02</td></tr>
-<tr class="separator:gac85b21bd07dc54b47b078bc8d250425f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga9a7d1d49662ff9bf942dedddc125740b" id="r_ga9a7d1d49662ff9bf942dedddc125740b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9a7d1d49662ff9bf942dedddc125740b">ACQMODE_TIMING_CSTOP</a>&#160;&#160;&#160;0x12</td></tr>
 <tr class="separator:ga9a7d1d49662ff9bf942dedddc125740b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gaee42b070e6f8d8fe1c9b513943df205d" id="r_gaee42b070e6f8d8fe1c9b513943df205d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaee42b070e6f8d8fe1c9b513943df205d">ACQMODE_TIMING_STREAMING</a>&#160;&#160;&#160;0x22</td></tr>
 <tr class="separator:gaee42b070e6f8d8fe1c9b513943df205d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga7b7115af3b77fb13b995e63d111b1d1d" id="r_ga7b7115af3b77fb13b995e63d111b1d1d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7b7115af3b77fb13b995e63d111b1d1d">ACQMODE_TIMING_TRG_MATCHING</a>&#160;&#160;&#160;0x02</td></tr>
+<tr class="separator:ga7b7115af3b77fb13b995e63d111b1d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga1f9b95878eb5f66be85f3de2eebe77e6" id="r_ga1f9b95878eb5f66be85f3de2eebe77e6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1f9b95878eb5f66be85f3de2eebe77e6">ACQMODE_COMMON_START</a>&#160;&#160;&#160;0x02</td></tr>
 <tr class="separator:ga1f9b95878eb5f66be85f3de2eebe77e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga55ce2ab9e647debc044c1a48d16c1d86" id="r_ga55ce2ab9e647debc044c1a48d16c1d86"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga55ce2ab9e647debc044c1a48d16c1d86">ACQMODE_COMMON_STOP</a>&#160;&#160;&#160;0x12</td></tr>
@@ -158,7 +158,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Spectroscopy Mode (Energy) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00230">230</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00234">234</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -175,7 +175,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Spectroscopy + Timing Mode (Energy + Tstamp) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00231">231</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00235">235</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -192,24 +192,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Common Start (List) XROC </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00232">232</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
-
-</div>
-</div>
-<a id="gac85b21bd07dc54b47b078bc8d250425f" name="gac85b21bd07dc54b47b078bc8d250425f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac85b21bd07dc54b47b078bc8d250425f">&#9670;&#160;</a></span>ACQMODE_TIMING_GATED</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ACQMODE_TIMING_GATED&#160;&#160;&#160;0x02</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Timing Mode - Gated XROC </p>
-
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00233">233</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00236">236</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -226,7 +209,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Common Stop (List) XROC </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00234">234</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00237">237</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -243,7 +226,24 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Streaming (List) XROC </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00235">235</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00238">238</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+
+</div>
+</div>
+<a id="ga7b7115af3b77fb13b995e63d111b1d1d" name="ga7b7115af3b77fb13b995e63d111b1d1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7b7115af3b77fb13b995e63d111b1d1d">&#9670;&#160;</a></span>ACQMODE_TIMING_TRG_MATCHING</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ACQMODE_TIMING_TRG_MATCHING&#160;&#160;&#160;0x02</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Timing Mode - Gated XROC </p>
+
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00239">239</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -260,7 +260,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Common Start (List) 5203 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00236">236</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00240">240</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -277,7 +277,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Common Stop (List) 5203 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00237">237</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00241">241</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -294,7 +294,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Streaming (List) 5203 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00238">238</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00242">242</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -311,7 +311,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Timing Mode - Trigger Matching (List) 5203 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00239">239</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00243">243</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -328,7 +328,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Test Mode - (Common start, List) 5203 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00240">240</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00244">244</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -345,7 +345,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Counting Mode (MCS) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00241">241</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00245">245</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -362,7 +362,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Waveform Mode </p>
 
-<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00242">242</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00062_source.html#l00246">246</a> of file <a class="el" href="a00062_source.html">FERSlib.h</a>.</p>
 
 </div>
 </div>
@@ -371,7 +371,7 @@ Macros</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

@@ -13,6 +13,7 @@
 * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. The user relies on the
 * software, documentation and results solely at his own risk.
 ******************************************************************************/
+//AGGIUNGERE A_LIST_SIZE COME PARAMETRO DA SETTARE SULLA SET E GET
 
 #include "FERS_MultiPlatform.h"
 
@@ -146,31 +147,41 @@ int Configure5202(int handle, int mode) {
 			ret |= FERS_WriteRegister(handle, a_t1_out_mask, 1);  // set T1-OUT = T1-IN
 		}
 		//if (FERScfg->T0_outMask != (1 << 4)) Con_printf("LCSw", "WARNING: T1-OUT setting has been overwritten for Start daisy chaining\n");
-	} else if (FERScfg[brd]->StartRunMode == STARTRUN_TDL) {
+	} else if (FERScfg[brd]->StartRunMode == STARTRUN_TDL ||
+		FERScfg[brd]->StartRunMode == STARTRUN_TDL_EXTRUN ||
+		FERScfg[brd]->StartRunMode == STARTRUN_TDL_GPS) {
 		ret |= FERS_WriteRegister(handle, a_run_mask, 0x01);
+		//if (FERS_CONNECTIONTYPE(handle) == FERS_CONNECTIONTYPE_TDL) {
+		//	if ((FERScfg[brd]->StartRunMode == STARTRUN_TDL_GPS))
+		//		ret |= FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_PPS_SOURCE, FERScfg[brd]->GPSPPSSource); // Set PPS source if GPS start is selected
+		//	else
+		//		ret |= FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_PPS_SOURCE, VR_PPS_DISABLE); // Set PPS source if GPS start is selected
+		//} else {
+		//	FERS_LibMsg("[WARNING] Cannot set GPS PPS source: TDL connection not established\n");
+		//}		}
 	}
 
 	// Set Tref mask
-	FERS_WriteRegister(handle, a_tref_mask, FERScfg[brd]->Tref_Mask);
+	ret |= FERS_WriteRegister(handle, a_tref_mask, FERScfg[brd]->Tref_Mask);
 	// Set Tref window
-	FERS_WriteRegister(handle, a_tref_window, (uint32_t)(FERScfg[brd]->TrefWindow / ((float)CLK_PERIOD[FERS_INDEX(handle)] / 16)));
+	ret |= FERS_WriteRegister(handle, a_tref_window, (uint32_t)(FERScfg[brd]->TrefWindow / ((float)CLK_PERIOD[FERS_INDEX(handle)] / 16)));
 	//uint32_t trf_w = (uint32_t)(FERScfg->TrefWindow / ((float)CLK_PERIOD / 16));
 	// Set Tref delay
 	if ((FERScfg[brd]->AcquisitionMode == ACQMODE_TIMING_CSTART) || (FERScfg[brd]->AcquisitionMode == ACQMODE_TSPECT))
-		FERS_WriteRegister(handle, a_tref_delay, (uint32_t)(FERScfg[brd]->TrefDelay / (float)CLK_PERIOD[FERS_INDEX(handle)]));
+		ret |= FERS_WriteRegister(handle, a_tref_delay, (uint32_t)(FERScfg[brd]->TrefDelay / (float)CLK_PERIOD[FERS_INDEX(handle)]));
 	else if (FERScfg[brd]->AcquisitionMode == ACQMODE_TIMING_CSTOP) {
 		float td = (float)(FERScfg[brd]->TrefDelay / CLK_PERIOD[FERS_INDEX(handle)]) - (float)(FERScfg[brd]->TrefWindow / ((float)CLK_PERIOD[FERS_INDEX(handle)]));
 		//int32_t td = ((int32_t)(-FERScfg->TrefWindow / ((float)CLK_PERIOD)) + (int32_t)(FERScfg->TrefDelay / ((float)CLK_PERIOD)));
-		FERS_WriteRegister(handle, a_tref_delay, (uint32_t)td);
+		ret |= FERS_WriteRegister(handle, a_tref_delay, (uint32_t)td);
 	}
 
 
 	// Set Trigger Logic
-	FERS_WriteRegister(handle, a_tlogic_def, (FERScfg[brd]->MajorityLevel << 8) | (FERScfg[brd]->TriggerLogic & 0xFF));
+	ret |= FERS_WriteRegister(handle, a_tlogic_def, (FERScfg[brd]->MajorityLevel << 8) | (FERScfg[brd]->TriggerLogic & 0xFF));
 	// Set Veto mask
-	FERS_WriteRegister(handle, a_veto_mask, FERScfg[brd]->Veto_Mask);
+	ret |= FERS_WriteRegister(handle, a_veto_mask, FERScfg[brd]->Veto_Mask);
 	// Set Validation mask
-	FERS_WriteRegister(handle, a_validation_mask, FERScfg[brd]->Validation_Mask);
+	ret |= FERS_WriteRegister(handle, a_validation_mask, FERScfg[brd]->Validation_Mask);
 
 	// Set Test pulse Source and Amplitude
 	if (FERScfg[brd]->TestPulseSource == -1) {  // OFF
@@ -188,12 +199,12 @@ int Configure5202(int handle, int mode) {
 		ret |= FERS_WriteRegister(handle, a_tpulse_ctrl, Tpulse_ctrl);
 		ret |= FERS_WriteRegister(handle, a_tpulse_dac, FERScfg[brd]->TestPulseAmplitude);
 	}
-	ConfigureProbe5202(handle);
+	ret |= ConfigureProbe5202(handle);
 	// Set Digital Probe in concentrator (if present)
 	if (FERS_CONNECTIONTYPE(handle) == FERS_CONNECTIONTYPE_TDL) {
-		if (FERScfg[brd]->CncProbe_A >= 0) FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_FA_FN, VR_IO_FUNCTION_ZERO);  // Set FA function = ZERO
-		if (FERScfg[brd]->CncProbe_B >= 0) FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_FB_FN, VR_IO_FUNCTION_ZERO);  // Set FB function = ZERO
-		FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_DEBUG, FERScfg[brd]->CncProbe_A | (FERScfg[brd]->CncProbe_B << 8));
+		if (FERScfg[brd]->CncProbe_A > 0) ret |= FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_FA_FN, VR_IO_FUNCTION_ZERO);  // Set FA function = ZERO
+		if (FERScfg[brd]->CncProbe_B > 0) ret |= FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_FB_FN, VR_IO_FUNCTION_ZERO);  // Set FB function = ZERO
+		ret |= FERS_WriteRegister(FERS_CNC_HANDLE(handle), VR_IO_DEBUG, FERScfg[brd]->CncProbe_A | (FERScfg[brd]->CncProbe_B << 8));
 	}
 
 
@@ -247,7 +258,7 @@ int Configure5202(int handle, int mode) {
 	ret |= FERS_WriteRegisterSlice(handle, a_amux_seq_ctrl, 8, 9, FERScfg[brd]->MuxNSmean);
 
 	// Set Trigger Hold-off (for channel triggers)
-	FERS_WriteRegister(handle, a_trgho, (uint32_t)(FERScfg[brd]->TrgHoldOff / CLK_PERIOD[FERS_INDEX(handle)]));
+	ret |= FERS_WriteRegister(handle, a_trgho, (uint32_t)(FERScfg[brd]->TrgHoldOff / CLK_PERIOD[FERS_INDEX(handle)]));
 
 	if (ret) goto abortcfg;
 
@@ -337,8 +348,8 @@ int Configure5202(int handle, int mode) {
 	ret |= FERS_HV_Set_Imax(handle, FERScfg[brd]->HV_Imax); // same for Imax...
 	ret |= FERS_HV_Set_Imax(handle, FERScfg[brd]->HV_Imax);
 
-	FERS_HV_Set_Tsens_Coeff(handle, FERScfg[brd]->TempSensCoeff);
-	FERS_HV_Set_TempFeedback(handle, FERScfg[brd]->EnableTempFeedback, FERScfg[brd]->TempFeedbackCoeff);
+	ret |= FERS_HV_Set_Tsens_Coeff(handle, FERScfg[brd]->TempSensCoeff);
+	ret |= FERS_HV_Set_TempFeedback(handle, FERScfg[brd]->EnableTempFeedback, FERScfg[brd]->TempFeedbackCoeff);
 	if (ret) goto abortcfg;
 
 
@@ -356,6 +367,7 @@ int Configure5202(int handle, int mode) {
 	return 0;
 
 abortcfg:
+	_setLastLocalError("Error brd%d at: %s. Exit Code = %d\n", FERS_INDEX(handle), CfgStep, ret);
 	//sprintf(ErrorMsg, "Error at: %s. Exit Code = %d\n", CfgStep, ret);
 	return ret;
 }

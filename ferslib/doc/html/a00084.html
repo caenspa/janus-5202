@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -406,6 +406,15 @@ $(function(){initNavTree('a00084.html',''); initResizable(true); });
 <tr class="memitem:ga5c0ae8dfea41610cc8dccde7d0b7c581" id="r_ga5c0ae8dfea41610cc8dccde7d0b7c581"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5c0ae8dfea41610cc8dccde7d0b7c581">a_tlogic_mask_1</a>&#160;&#160;&#160;0x01000144</td></tr>
 <tr class="memdesc:ga5c0ae8dfea41610cc8dccde7d0b7c581"><td class="mdescLeft">&#160;</td><td class="mdescRight">Trigger FPGA-Tlogic mask (in A5202 it corresponds to a_tdiscr_mask_1)  <br /></td></tr>
 <tr class="separator:ga5c0ae8dfea41610cc8dccde7d0b7c581"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga33753c211b3eb4901b9788579a127ecc" id="r_ga33753c211b3eb4901b9788579a127ecc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga33753c211b3eb4901b9788579a127ecc">a_fpga_temp_5204</a>&#160;&#160;&#160;0x01000450</td></tr>
+<tr class="memdesc:ga33753c211b3eb4901b9788579a127ecc"><td class="mdescLeft">&#160;</td><td class="mdescRight">FPGA die Temperature.  <br /></td></tr>
+<tr class="separator:ga33753c211b3eb4901b9788579a127ecc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad4732bceb8c59a3cdd5a094587f670f7" id="r_gad4732bceb8c59a3cdd5a094587f670f7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad4732bceb8c59a3cdd5a094587f670f7">a_board_temp_5204</a>&#160;&#160;&#160;0x01000454</td></tr>
+<tr class="memdesc:gad4732bceb8c59a3cdd5a094587f670f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Board temperature near PIC/FPGA.  <br /></td></tr>
+<tr class="separator:gad4732bceb8c59a3cdd5a094587f670f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad13ff6536950eb390ebd28e87f63ee11" id="r_gad13ff6536950eb390ebd28e87f63ee11"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad13ff6536950eb390ebd28e87f63ee11">a_tdc_temp_5204</a>&#160;&#160;&#160;0x01000458</td></tr>
+<tr class="memdesc:gad13ff6536950eb390ebd28e87f63ee11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Board temperature near TDC0.  <br /></td></tr>
+<tr class="separator:gad13ff6536950eb390ebd28e87f63ee11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p>FERS configuration registers. </p>
@@ -2217,12 +2226,66 @@ $(function(){initNavTree('a00084.html',''); initResizable(true); });
 
 </div>
 </div>
+<a id="ga33753c211b3eb4901b9788579a127ecc" name="ga33753c211b3eb4901b9788579a127ecc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga33753c211b3eb4901b9788579a127ecc">&#9670;&#160;</a></span>a_fpga_temp_5204</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define a_fpga_temp_5204&#160;&#160;&#160;0x01000450</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>FPGA die Temperature. </p>
+
+<p class="definition">Definition at line <a class="el" href="a00071_source.html#l00153">153</a> of file <a class="el" href="a00071_source.html">FERS_Registers_520X.h</a>.</p>
+
+</div>
+</div>
+<a id="gad4732bceb8c59a3cdd5a094587f670f7" name="gad4732bceb8c59a3cdd5a094587f670f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad4732bceb8c59a3cdd5a094587f670f7">&#9670;&#160;</a></span>a_board_temp_5204</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define a_board_temp_5204&#160;&#160;&#160;0x01000454</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Board temperature near PIC/FPGA. </p>
+
+<p class="definition">Definition at line <a class="el" href="a00071_source.html#l00154">154</a> of file <a class="el" href="a00071_source.html">FERS_Registers_520X.h</a>.</p>
+
+</div>
+</div>
+<a id="gad13ff6536950eb390ebd28e87f63ee11" name="gad13ff6536950eb390ebd28e87f63ee11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad13ff6536950eb390ebd28e87f63ee11">&#9670;&#160;</a></span>a_tdc_temp_5204</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define a_tdc_temp_5204&#160;&#160;&#160;0x01000458</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Board temperature near TDC0. </p>
+
+<p class="definition">Definition at line <a class="el" href="a00071_source.html#l00155">155</a> of file <a class="el" href="a00071_source.html">FERS_Registers_520X.h</a>.</p>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

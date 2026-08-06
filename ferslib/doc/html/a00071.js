@@ -1,7 +1,7 @@
 var a00071 =
 [
-    [ "XR_Cfg_t", "a00166.html", "a00166" ],
-    [ "picoTDC_Cfg_t", "a00186.html", "a00186" ],
+    [ "XR_Cfg_t", "a00183.html", "a00183" ],
+    [ "picoTDC_Cfg_t", "a00203.html", "a00203" ],
     [ "_REGISTERS_H", "a00071.html#ae262ca929c957c7d7ae3f41669420e56", null ],
     [ "INDIV_ADDR", "a00071.html#a116ba9d99dc2ecb5f1f60001adc5defe", null ],
     [ "BCAST_ADDR", "a00071.html#a374a2433cdeee0a6348836c44bef6501", null ],
@@ -105,6 +105,9 @@ var a00071 =
     [ "a_spi_data", "a00084.html#gae1db65a468624f897bdb49d32ef71d6c", null ],
     [ "a_tlogic_mask_0", "a00084.html#ga245fca6cdd798dd23b7ac7a3fc0ffcde", null ],
     [ "a_tlogic_mask_1", "a00084.html#ga5c0ae8dfea41610cc8dccde7d0b7c581", null ],
+    [ "a_fpga_temp_5204", "a00084.html#ga33753c211b3eb4901b9788579a127ecc", null ],
+    [ "a_board_temp_5204", "a00084.html#gad4732bceb8c59a3cdd5a094587f670f7", null ],
+    [ "a_tdc_temp_5204", "a00084.html#gad13ff6536950eb390ebd28e87f63ee11", null ],
     [ "STATUS_READY", "a00071.html#a64f314e17a1be8e6c8e09bb90b9ecb68", null ],
     [ "STATUS_FAIL", "a00071.html#a9024ed05f7df784637ef7b44ca8caf97", null ],
     [ "STATUS_RUNNING", "a00071.html#a799b04d03f49612e3e636b56c3972b80", null ],

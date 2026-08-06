@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.13.2"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>CAEN FERS Library: Library info</title>
+<title>CAEN FERS Library: API</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -100,64 +100,139 @@ $(function(){initNavTree('a00103.html',''); initResizable(true); });
 
 <div class="header">
   <div class="summary">
+<a href="#groups">Topics</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">Library info<div class="ingroups"><a class="el" href="a00102.html">API</a></div></div></div>
+  <div class="headertitle"><div class="title">API</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>FERSlib Application programmin interface.  
+<a href="#details">More...</a></p>
 <div class="dynheader">
-Collaboration diagram for Library info:</div>
+Collaboration diagram for API:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="a00103.svg" width="190" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="a00103.svg" width="279" height="663"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="groups" name="groups"></a>
+Topics</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00104.html">Library info</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00105.html">Messaging and errors</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00106.html">RawData Saving/Loading</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00107.html">Open/Close</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00108.html">Read/Write registers</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00109.html">Pedestal</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00110.html">Board info</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00111.html">Read sensors temperature</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00112.html">High Voltage control</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00113.html">FERS configuration</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00114.html">Data readout</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00115.html">Firmware upgrade</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="a00116.html">A5256 adapter</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:gae01dbc586317285988ba3f9d5938a183" id="r_gae01dbc586317285988ba3f9d5938a183"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae01dbc586317285988ba3f9d5938a183">FERS_GetLibReleaseNum</a> ()</td></tr>
-<tr class="memdesc:gae01dbc586317285988ba3f9d5938a183"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the release number of the library.  <br /></td></tr>
-<tr class="separator:gae01dbc586317285988ba3f9d5938a183"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga153a3ffffeeda1b4836155e6f025b48b" id="r_ga153a3ffffeeda1b4836155e6f025b48b"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga153a3ffffeeda1b4836155e6f025b48b">FERS_GetLibReleaseDate</a> ()</td></tr>
-<tr class="memdesc:ga153a3ffffeeda1b4836155e6f025b48b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the release date of the library.  <br /></td></tr>
-<tr class="separator:ga153a3ffffeeda1b4836155e6f025b48b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga865188e68259131b1380ee498dfc1214" id="r_ga865188e68259131b1380ee498dfc1214"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga865188e68259131b1380ee498dfc1214">FERS_DumpBoardRegister</a> (int handle)</td></tr>
+<tr class="memdesc:ga865188e68259131b1380ee498dfc1214"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dump the board register information to a file.  <br /></td></tr>
+<tr class="separator:ga865188e68259131b1380ee498dfc1214"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gae6ca7e8798eb46331b4a7304723acc44" id="r_gae6ca7e8798eb46331b4a7304723acc44"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae6ca7e8798eb46331b4a7304723acc44">FERS_DumpCfgSaved</a> (int handle)</td></tr>
+<tr class="memdesc:gae6ca7e8798eb46331b4a7304723acc44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dump the saved configuration.  <br /></td></tr>
+<tr class="separator:gae6ca7e8798eb46331b4a7304723acc44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga336b70580c4e9abd6f42d5b5f71502e4" id="r_ga336b70580c4e9abd6f42d5b5f71502e4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga336b70580c4e9abd6f42d5b5f71502e4">FERS_DisableThrCalib</a> (int handle)</td></tr>
+<tr class="memdesc:ga336b70580c4e9abd6f42d5b5f71502e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable threshold calibration.  <br /></td></tr>
+<tr class="separator:ga336b70580c4e9abd6f42d5b5f71502e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<p>FERSlib Application programmin interface. </p>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="gae01dbc586317285988ba3f9d5938a183" name="gae01dbc586317285988ba3f9d5938a183"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae01dbc586317285988ba3f9d5938a183">&#9670;&#160;</a></span>FERS_GetLibReleaseNum()</h2>
+<a id="ga865188e68259131b1380ee498dfc1214" name="ga865188e68259131b1380ee498dfc1214"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga865188e68259131b1380ee498dfc1214">&#9670;&#160;</a></span>FERS_DumpBoardRegister()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">char * FERS_GetLibReleaseNum </td>
+          <td class="memname">int FERS_DumpBoardRegister </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Get the release number of the library. </p>
-<dl class="section return"><dt>Returns</dt><dd>FERSlib release number </dd></dl>
+<p>Dump the board register information to a file. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">handle</td><td>Handle to the FERS device </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>0 on success, or a negative error code as defined in <a class="el" href="a00087.html#ga3b7f684434356c7a07c9663233e2377c" title="Error codes.">FERSLIB_ErrorCodes</a> </dd></dl>
 
 </div>
 </div>
-<a id="ga153a3ffffeeda1b4836155e6f025b48b" name="ga153a3ffffeeda1b4836155e6f025b48b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga153a3ffffeeda1b4836155e6f025b48b">&#9670;&#160;</a></span>FERS_GetLibReleaseDate()</h2>
+<a id="gae6ca7e8798eb46331b4a7304723acc44" name="gae6ca7e8798eb46331b4a7304723acc44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae6ca7e8798eb46331b4a7304723acc44">&#9670;&#160;</a></span>FERS_DumpCfgSaved()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">char * FERS_GetLibReleaseDate </td>
+          <td class="memname">int FERS_DumpCfgSaved </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Get the release date of the library. </p>
-<dl class="section return"><dt>Returns</dt><dd>FERSlib release date </dd></dl>
+<p>Dump the saved configuration. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">handle</td><td>Handle to the FERS device </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>0 on success, or a negative error code as defined in <a class="el" href="a00087.html#ga3b7f684434356c7a07c9663233e2377c" title="Error codes.">FERSLIB_ErrorCodes</a> </dd></dl>
+
+</div>
+</div>
+<a id="ga336b70580c4e9abd6f42d5b5f71502e4" name="ga336b70580c4e9abd6f42d5b5f71502e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga336b70580c4e9abd6f42d5b5f71502e4">&#9670;&#160;</a></span>FERS_DisableThrCalib()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int FERS_DisableThrCalib </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Disable threshold calibration. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">handle</td><td>Board handle </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>0 on success, or a negative error code as defined in <a class="el" href="a00087.html#ga3b7f684434356c7a07c9663233e2377c" title="Error codes.">FERSLIB_ErrorCodes</a> </dd></dl>
 
 </div>
 </div>
@@ -166,7 +241,7 @@ Functions</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

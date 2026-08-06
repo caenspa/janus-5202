@@ -25,6 +25,13 @@
 #include "Statistics.h"
 
 
+#define _MONITOR      0
+
+#if (_MONITOR == 1) && defined(WIN32)
+#include <share.h> // _fsopen(), with option _SH_DENYWR allow the file to be opened by another process for reading, using a monitor
+#endif
+
+
 // ****************************************************
 // Global Variables
 // ****************************************************
@@ -98,7 +105,11 @@ static void IncreaseListSubRun(int type) {
 		of_list_b = fopen(filename, "wb");
 	} else if (type == 1) {
 		strcat(filename, ".csv");
+#if (_MONITOR == 1) && defined(WIN32)
+		of_list_c = _fsopen(filename, "w", _SH_DENYWR);
+#else
 		of_list_c = fopen(filename, "w");
+#endif
 	} else {
 		strcat(filename, ".txt");
 		of_list_a = fopen(filename, "w");
@@ -268,22 +279,21 @@ int WriteListfileHeader() {
 		int en2ts = (Enable_2nd_tstamp & 1);
 		if (dtqh == DTQ_SPECT) {
 			if (en2ts) fprintf(of_list_a, "Brd  Ch       LG       HG        TStamp_us       TStamp2_us        TrgID    NChs\n");
-			else fprintf(of_list_a, "Brd  Ch       LG       HG        TStamp_us        TrgID    NChs\n");
+			else fprintf(of_list_a, "Brd  Ch       LG       HG        TStamp_us        TrgID    NChs\n");		
 		} else if (dtqh == DTQ_TSPECT) {
 			if (EnableToT) fprintf(of_list_a, "Brd  Ch       LG       HG  ToA_%-3s  ToT_%-3s", unit, unit);
 			else fprintf(of_list_a, "Brd  Ch       LG       HG  ToA_%-3s", unit);
 			if (en2ts) fprintf(of_list_a, "        TStamp_us       TStamp2_us    Tref_TStamp_us         TrgID    NChs\n");
-			else fprintf(of_list_a, "        TStamp_us    Tref_TStamp_us         TrgID    NChs\n");
-		} else if (dtqh == DTQ_TIMING) {
+			else fprintf(of_list_a, "        TStamp_us    Tref_TStamp_us         TrgID    NChs\n");		} 
+		else if (dtqh == DTQ_TIMING) {
 			if (EnableToT) fprintf(of_list_a, "Brd  Ch  ToA_%-3s  ToT_%-3s", unit, unit);
 			else fprintf(of_list_a, "Brd  Ch  ToA_%-3s", unit);
 			fprintf(of_list_a, "        TStamp_us		NHits\n");
 		} else if (dtqh == DTQ_COUNT) {
 			if (en2ts) fprintf(of_list_a, "Brd  Ch          Cnt       TStamp_us       TStamp2_us        TrgID    NChs\n");
-			else fprintf(of_list_a, "Brd  Ch          Cnt       TStamp_us        TrgID		NChs\n");
-		}
+			else fprintf(of_list_a, "Brd  Ch          Cnt       TStamp_us        TrgID		NChs\n");		}
 
-		ascii_size = ftell(of_list_a);
+		ascii_size = j_ftell(of_list_a);
 	}
 	if (of_list_c != NULL) {  // CSV Header
 		// Write Header
@@ -305,8 +315,7 @@ int WriteListfileHeader() {
 		fprintf(of_list_c, "TStamp_us,");
 		if ((type_file & 0x80) && ((type_file & 0xF) != ACQMODE_TIMING_CSTART)) fprintf(of_list_c, "Rel_TStamp_us,");
 		if (type_file == ACQMODE_TSPECT) fprintf(of_list_c, "Tref_TStamp_us,");
-		if ((type_file & 0xF) != ACQMODE_TIMING_CSTART) fprintf(of_list_c, "Trg_Id,");
-		if ((type_file & 0xF) == ACQMODE_TIMING_CSTART) fprintf(of_list_c, "Board_Id,Num_Hits,");
+		if ((type_file & 0xF) != ACQMODE_TIMING_CSTART) fprintf(of_list_c, "Trg_Id,");		if ((type_file & 0xF) == ACQMODE_TIMING_CSTART) fprintf(of_list_c, "Board_Id,Num_Hits,");
 		else fprintf(of_list_c, "Board_Id,Num_Chs,");
 
 		if ((type_file & ACQMODE_SPECT)) {
@@ -325,7 +334,7 @@ int WriteListfileHeader() {
 		if ((type_file & 0xF) == ACQMODE_COUNT) {
 			fprintf(of_list_c, "ChannelMask,CH_Id,Counts\n");
 		}
-		csv_size = ftell(of_list_c);
+		csv_size = j_ftell(of_list_c);
 	}
 	if (of_servInfo != NULL) {
 		fprintf(of_servInfo, "TStampPC\t");
@@ -375,14 +384,14 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 
 		//char z[2], x[2], q[2];
 		uint8_t b8 = brd;
-
+		//int32_t DeltaTref = 0;
 		double DeltaTref_f = 0;
 		if (ev->Tref_tstamp > 0 && isTSpect) {
 			int64_t DeltaTref = ((ev->tstamp_clk << 4) & 0xFFFFFFFF80000000) | ev->Tref_tstamp;
 			DeltaTref_f = (double)DeltaTref * TOA_LSB_ns / 1000;
 		}
 
-		for (uint8_t i = 0; i < MAX_NCH; ++i) {
+		for (uint8_t i = 0; i < MAX_NCH; ++i) {			
 			masked[i] = 0;
 			tmp_enL[i] = rebin_energy(ev->energyLG[i]);
 			tmp_enH[i] = rebin_energy(ev->energyHG[i]);
@@ -397,7 +406,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			if (dtq & 0x80) size += sizeof(ev->rel_tstamp_us);
 			if (isTSpect) size += sizeof(DeltaTref_f);
 			for (uint8_t i = 0; i < MAX_NCH; i++) {	// DNIN: Is it somehow usefull keeping the condition temp_enL/H >= 0??
-				datatype = 0;
+				datatype = 0;				
 				if ((ev->chmask >> i) & 1) size += (sizeof(i) + sizeof(datatype));
 				else continue;
 				if (tmp_enL[i] >= 0 && ((GainSelect & GAIN_SEL_LOW) || GainSelect == GAIN_SEL_AUTO)) {
@@ -431,7 +440,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			fwrite(&trgid, sizeof(trgid), 1, of_list_b);
 			fwrite(&ev->chmask, sizeof(ev->chmask), 1, of_list_b);
 			fwrite(&num_of_hits, sizeof(num_of_hits), 1, of_list_b);
-			for(uint8_t i=0; i<MAX_NCH; i++) {
+			for(uint8_t i=0; i<MAX_NCH; i++) {				
 				if ((ev->chmask >> i) & 1) {
 					uint8_t tmp_type = data_t[i];
 					uint16_t tmp_nrgL = tmp_enL[i];
@@ -510,7 +519,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			fprintf(of_list_a, "%s", allChVal);
 			fflush(of_list_a);
 
-			ascii_size = ftell(of_list_a);
+			ascii_size = j_ftell(of_list_a);
 		}
 		if (of_list_c != NULL) {
 			char allChVal[MAX_NCH * 512] = "";
@@ -537,7 +546,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 					else sprintf(cat_line, "-1,");
 					strcat(line, cat_line);
 				}
-				sprintf(cat_line, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%d,0x%" PRIx8, trgid, brd, num_of_hits, ev->chmask, i, datatype);				
+				sprintf(cat_line, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%d,0x%" PRIx8, trgid, brd, num_of_hits, ev->chmask, i, datatype);						
 				strcat(line, cat_line);
 				//fprintf(of_list_c, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%d,0x%" PRIx8 ",", trgid, brd, num_of_hits, ev->chmask, j, datatype);
 				if (datatype & 0x1) sprintf(cat_line, ",%" PRIu16 "", tmp_enL[i]); //fprintf(of_list_c, "%" PRIu16, tmp_enL[j]);
@@ -572,7 +581,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			}
 			fprintf(of_list_c, "%s", allChVal);
 			fflush(of_list_c);
-			csv_size = ftell(of_list_c);
+			csv_size = j_ftell(of_list_c);
 		}
 	}
 
@@ -581,7 +590,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 	// ----------------------------------------------------------------------------------
 	else if ((dtq & 0x0F) == DTQ_COUNT) {
 		CountingEvent_t *ev = (CountingEvent_t *)generic_ev;
-		uint8_t i, b8 = brd;
+		uint8_t b8 = brd;
 		uint8_t chId[FERSLIB_MAX_NCH] = { 0 };
 		uint64_t cntW[FERSLIB_MAX_NCH] = { 0 };
 		
@@ -593,7 +602,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 		// else, the mask is set at max
 		uint64_t ev_chmask = ev->chmask & ChEnableMask; 
 		
-		for (i = 0; i < MAX_NCH; ++i) {
+		for (uint8_t i = 0; i < MAX_NCH; ++i) {
 			if ((ev->chmask >> i) & 1) {
 				chId[num_of_hits] = i;
 				cntW[num_of_hits] = ev->counts[i];
@@ -614,7 +623,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			//fwrite(&ChEnableMask, sizeof(ev->chmask), 1, of_list_b);
 			fwrite(&ev_chmask, sizeof(ev_chmask), 1, of_list_b);
 			fwrite(&num_of_hits, sizeof(num_of_hits), 1, of_list_b);
-			for (i = 0; i < num_of_hits; ++i) {
+			for (uint8_t i = 0; i < num_of_hits; ++i) {				
 				fwrite(&chId[i], sizeof(uint8_t), 1, of_list_b);
 				fwrite(&cntW[i], sizeof(uint64_t), 1, of_list_b);
 			}
@@ -626,7 +635,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 				if (dtq & 0x80) sprintf(allChVal, "%s%3d  --          -- %16.3lf %16.3f %12" PRIu64 "\t\t%d\n", allChVal, brd, ts, ev->rel_tstamp_us, trgid, num_of_hits);  //fprintf(of_list_a, "%3d  --          -- %16.3lf %16.3f %12" PRIu64 "\t\t%d\n", brd, ts, ev->rel_tstamp_us, trgid, num_of_hits);
 				else sprintf(allChVal, "%s%3d  --          -- %16.3lf %12" PRIu64 "\t\t%d\n", allChVal, brd, ts, trgid, num_of_hits);  //fprintf(of_list_a, "%3d  --          -- %16.3lf %12" PRIu64 "\t\t%d\n", brd, ts, trgid, num_of_hits);
 			} else {
-				for (i = 0; i < num_of_hits; ++i) {
+				for (uint8_t i = 0; i < num_of_hits; ++i) {
 					char line[512] = "";
 					char cat_line[256] = "";
 					sprintf(line, "%s%3d  %02d %12" PRIu64, line, brd, chId[i], cntW[i]);
@@ -652,11 +661,11 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			}
 			fprintf(of_list_a, "%s", allChVal);
 			fflush(of_list_a);
-			ascii_size = ftell(of_list_a);
+			ascii_size = j_ftell(of_list_a);
 		}
 		if (of_list_c != NULL) {
 			char allChVal[MAX_NCH * 512] = "";
-			for (i = 0; i < num_of_hits; ++i) {
+			for (uint8_t i = 0; i < num_of_hits; ++i) {
 				char line[512] = "";
 				char cat_line[256] = "";
 				sprintf(line, "%.3f,", ts);
@@ -666,7 +675,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 					strcat(line, cat_line);
 				}
 				//fprintf(of_list_c, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%d,%" PRIu32"\n", trgid, brd, num_of_hits, ChEnableMask, i, ev->counts[i]);
-				sprintf(cat_line, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%" PRIu8 ",%" PRIu64"\n", trgid, brd, num_of_hits, ev_chmask, chId[i], cntW[i]);
+				sprintf(cat_line, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%" PRIu8 ", %" PRIu64"\n", trgid, brd, num_of_hits, ev_chmask, chId[i], cntW[i]);
 				strcat(line, cat_line);
 				//fprintf(of_list_c, "%" PRIu64 ",%d,%d,0x%" PRIx64 ",%" PRIu8 ", % " PRIu64"\n", trgid, brd, num_of_hits, ev_chmask, chId[i], cntW[i]);
 				strcat(allChVal, line);
@@ -677,7 +686,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			}
 			fprintf(of_list_c, "%s", allChVal);
 			fflush(of_list_c);
-			csv_size = ftell(of_list_c);
+			csv_size = j_ftell(of_list_c);
 		}
 	}
 
@@ -689,7 +698,6 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 		double fine_tstamp = (double)(ev->Tref_tstamp) * TOA_LSB_ns / 1000.0;  // tstampclk is 8ns LSB, TrefTstamp is 0.5 ns, a factor 16
 		if (ev->nhits <= 0)	return 0;
 		datatype = 0x0;
-		uint32_t i;
 		uint8_t b8 = brd;
 		
 		if (of_list_b != NULL && (J_cfg.OutFileEnableMask && OUTFILE_LIST_BIN)) {
@@ -698,7 +706,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			uint16_t size = sizeof(size) + sizeof(b8) + sizeof(fine_tstamp) + sizeof(ev->nhits); // +sizeof(trgid); //trgid = 0 in timing mode
 			// DNIN: as in Spect, tstamp and ToT may not be in data simultaneously, or simply ToT is disabled.
 			// Size must to be computed hit-wise
-			size += ev->nhits * (sizeof(ev->channel[i]) + sizeof(datatype));
+			size += ev->nhits * (sizeof(ev->channel[0]) + sizeof(datatype));
 			for (int chit = 0; chit < ev->nhits; ++chit) {
 				datatype = 0x0;
 				if (ev->tstamp[chit] > 0 || !J_cfg.EnableListZeroSuppr) {
@@ -720,7 +728,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			fwrite(&fine_tstamp, sizeof(fine_tstamp), 1, of_list_b);
 			//fwrite(&trgid, sizeof(trgid), 1, of_list_b);
 			fwrite(&ev->nhits, sizeof(ev->nhits), 1, of_list_b);
-			for(i=0; i<ev->nhits; i++) {
+			for(uint32_t i=0; i<ev->nhits; i++) {
 				float tmpToA = (float)(ev->tstamp[i] * TOA_LSB_ns);
 				float tmpToT = (float)(ev->ToT[i] * TOA_LSB_ns);
 				datatype = mydtype[i];
@@ -744,7 +752,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			int evg = 1;
 			char allChVal[MAX_NCH * 512] = "";
 
-			for(i=0; i<ev->nhits; i++) {
+			for(uint32_t i=0; i<ev->nhits; i++) {
 				char line[256] = "";
 				char cat_line[128] = "";
 				sprintf(line, "%3d  %02d ", brd, ev->channel[i]);
@@ -781,7 +789,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			}
 			fprintf(of_list_a, "%s", allChVal);
 			fflush(of_list_a);
-			ascii_size = ftell(of_list_a);
+			ascii_size = j_ftell(of_list_a);
 		}
 		if (of_list_c != NULL) {
 			char allChVal[MAX_NCH * 512] = "";
@@ -820,7 +828,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 			}
 			fprintf(of_list_c, "%s", allChVal);
 			fflush(of_list_c);
-			csv_size = ftell(of_list_c);
+			csv_size = j_ftell(of_list_c);
 		}
 	}
 
@@ -834,7 +842,7 @@ int SaveList(int brd, double ts, uint64_t trgid, void *generic_ev, int dtq)
 // ****************************************************
 // Save Run Temp HV list
 // ****************************************************
-int WriteTempHV(uint64_t pc_tstamp, ServEvent_t sev[MAX_NBRD]) {
+int WriteTempHV(uint64_t pc_tstamp, ServEvent5202_t sev[MAX_NBRD]) {
 	if (of_servInfo == NULL) return 0;
 	fprintf(of_servInfo, "%" PRIu64 "", pc_tstamp);
 	for (int i = 0; i < J_cfg.NumBrd; ++i) {
@@ -1008,6 +1016,14 @@ int SaveRunInfo()
 		if (rr != 0)
 			return -1;
 		char fver[100];
+
+		uint32_t FWver;
+		int ret = FERS_HV_Get_FWVer(handle[b], &FWver);
+		if (ret != 0) {
+			FWver = 0xFFFFFFFF; // if error, set to an impossible value
+		}
+		float* FWVersion = (float*)&FWver;
+
 		//if (FPGArev == 0) sprintf(fver, "BootLoader"); DNIN: mixed with an old version checker with register.
 		//else 
 		sprintf(fver, "%d.%d (Build = %04X)", (BoardInfo.FPGA_FWrev >> 8) & 0xFF, (BoardInfo.FPGA_FWrev) & 0xFF, (BoardInfo.FPGA_FWrev >> 16) & 0xFFFF);
@@ -1019,6 +1035,7 @@ int SaveRunInfo()
 			fprintf(iof, "\tuc FW revision = N.A.\n");
 		else
 			fprintf(iof, "\tuC FW revision = %08X\n", BoardInfo.uC_FWrev);
+		fprintf(iof, "\tA7585 FW version = %.1f\n", *FWVersion);
 	}
 	// CTIN: save event statistics
 	/*

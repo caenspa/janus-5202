@@ -1,18 +1,15 @@
 var a00107 =
 [
-    [ "FERS_ReadRegister", "a00107.html#ga27d71bb7a00c16aedf46fbc3a06163f3", null ],
-    [ "FERS_WriteRegister", "a00107.html#ga9f38c426952b711107aed4c51f3a3182", null ],
-    [ "FERS_WriteRegisterSlice", "a00107.html#gac2d385b716a0454d21fd652dc3f22bbc", null ],
-    [ "FERS_SendCommand", "a00107.html#ga1b94b7cec9902aa16804db8610281a5f", null ],
-    [ "FERS_SendCommandBroadcast", "a00107.html#ga68127c2a0961ddb72aae964dc8edaf4b", null ],
-    [ "FERS_I2C_ReadRegister", "a00107.html#ga2a0b764adb4565873013645f76ccdb97", null ],
-    [ "FERS_I2C_WriteRegister", "a00107.html#gac2a5cde073bd8bfe994a7b52f312f6c6", null ],
-    [ "FERS_I2C_WriteRegisterSlice", "a00107.html#gab50aee448dd8e381d1f5a0504b4b9fce", null ],
-    [ "FERS_ReadFlashPage", "a00107.html#gabe0e210b94af956c07c572e08761cedc", null ],
-    [ "FERS_WriteFlashPage", "a00107.html#gadf4dcd891d852b3a10602b7b9d594745", null ],
-    [ "FERS_XROC_WriteRegister", "a00107.html#gaaed033eb478c69abcd56163dbc65b41c", null ],
-    [ "FERS_XROC_ReadRegister", "a00107.html#ga815e08b2cc8a16bb1fbd15e959efa85e", null ],
-    [ "FERS_XROC_WriteRegisterSilce", "a00107.html#ga2232f4e49cdfb2b9ba6c48888f7ca930", null ],
-    [ "FERS_ReadConcentratorInfo", "a00107.html#gad77bf70c9a6967f47f7cd6114fd94508", null ],
-    [ "FERS_WriteBoardInfo", "a00107.html#gacbd49ce720c627544a5d811cc0187a40", null ]
+    [ "FERS_GetClockPeriod", "a00107.html#ga1a8627fefaedfb08b7f4f80b273bb20b", null ],
+    [ "FERS_OpenDevice", "a00107.html#ga4f4eef4a89ab990bdaab144a216e2ec2", null ],
+    [ "FERS_IsOpen", "a00107.html#gaf2a5d8afe36893d5d178f587c507e9fb", null ],
+    [ "FERS_IsOpenByHandle", "a00107.html#gaeb9dfdf778b7e2686389a410d6cb531d", null ],
+    [ "FERS_CloseDevice", "a00107.html#gad53c9094103b8fab17f84a6c0af65255", null ],
+    [ "FERS_TotalAllocatedMemory", "a00107.html#ga9749ebf586fa595653d103aeb6903cb5", null ],
+    [ "FERS_Reset_IPaddress", "a00107.html#gafb763506e1a8e2460d646bce54a8ca01", null ],
+    [ "FERS_Get_CncPath", "a00107.html#gae824bb108b06fcf2e5fc1d079cba0dc2", null ],
+    [ "FERS_EnumTDLchains", "a00107.html#gade2de4efc5aa9f6c0364b0825575dff6", null ],
+    [ "FERS_SyncTDLchains", "a00107.html#ga8ecef11f14b66d69d7a64f456b914168", null ],
+    [ "FERS_TDLchainsInitialized", "a00107.html#gab8f326e70f760802683c156cf5384fb4", null ],
+    [ "FERS_GetNumBrdConnected", "a00107.html#gade9f61610164a55a6717a976cfc63612", null ]
 ];

@@ -1,13 +1,9 @@
 var a00098 =
 [
-    [ "FERS_INDEX", "a00098.html#gada24a03855f045f1b01277d85fc1c2c9", null ],
-    [ "FERS_CONNECTIONTYPE", "a00098.html#gad154e7a7b1b1835eccf7c01be2e3f22c", null ],
-    [ "FERS_CONNECTIONTYPE_ETH", "a00098.html#gafe839bf7b22bc6ebf551a85d6fd5a6c4", null ],
-    [ "FERS_CONNECTIONTYPE_USB", "a00098.html#ga170c56ab0985e6d314e178b5838b3324", null ],
-    [ "FERS_CONNECTIONTYPE_TDL", "a00098.html#gaa6286033eebcd70a907212bf0500a973", null ],
-    [ "FERS_CONNECTIONTYPE_CNC", "a00098.html#ga3bccd24a3657fca3680ccc865fbc8188", null ],
-    [ "FERS_NODE", "a00098.html#ga8d8172791483ea582016390407ea0bfd", null ],
-    [ "FERS_CHAIN", "a00098.html#ga2f231dd77081b11594fb9565dad3347c", null ],
-    [ "FERS_CNCINDEX", "a00098.html#ga42746935cf618a8db41bce7343371bb0", null ],
-    [ "FERS_CNC_HANDLE", "a00098.html#ga2d72378af61f40dae35ae9745738bf34", null ]
+    [ "FLASH_PAGE_SIZE", "a00098.html#ga4cc14e2c99ae7f8e5a8e371d03c8532c", null ],
+    [ "FLASH_BIC_PAGE", "a00098.html#gac5d3477935ef2a1c185d9f336a347ea9", null ],
+    [ "FLASH_PEDCALIB_PAGE", "a00098.html#gaafceb8bdd44d1bd4f2e55cc3b97871c0", null ],
+    [ "FLASH_PEDCALIB_BCK_PAGE", "a00098.html#gaa549c380b67e1f1c01191aba41ee97cc", null ],
+    [ "FLASH_THR_OFFS_PAGE", "a00098.html#ga2056863e356cbeb8ea5510a4c1b12b42", null ],
+    [ "FLASH_THR_OFFS_BCK_PAGE", "a00098.html#ga1042a12b33cf4e62e7be9582b3723385", null ]
 ];

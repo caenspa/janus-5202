@@ -14,7 +14,7 @@
 * software, documentation and results solely at his own risk.
 ****************************************************************************** */
 
-#include "BinaryData_5202.h"
+#include "BinaryDataFERS.h"
 
 // Read (jump) the header, 
 // till 3.0:
@@ -114,7 +114,7 @@ void t_BinaryData::ComputeBinfileSize(std::ifstream& binfile) {
     binfile.seekg(0, std::ios::end);
     end = binfile.tellg();
     binfile.seekg(t_begin, std::ios::beg);
-    t_totsize = end - t_begin;
+    t_evts_size = end - t_begin;
     //t_read_size = t_begin;
 }
 

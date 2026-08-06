@@ -19,7 +19,7 @@
 #include "FERSlib.h"
 //! [IncludeHeader]
 
-#define DEMO_RELEASE_NUM   "1.0.0"
+#define DEMO_RELEASE_NUM   "1.1.0"
 
 
 #define PARSE_CONN		0

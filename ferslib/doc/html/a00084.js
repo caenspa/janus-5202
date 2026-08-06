@@ -99,5 +99,8 @@ var a00084 =
     [ "a_tdc1_temp", "a00084.html#ga524daf1dd2b1ebd102273525551d967b", null ],
     [ "a_spi_data", "a00084.html#gae1db65a468624f897bdb49d32ef71d6c", null ],
     [ "a_tlogic_mask_0", "a00084.html#ga245fca6cdd798dd23b7ac7a3fc0ffcde", null ],
-    [ "a_tlogic_mask_1", "a00084.html#ga5c0ae8dfea41610cc8dccde7d0b7c581", null ]
+    [ "a_tlogic_mask_1", "a00084.html#ga5c0ae8dfea41610cc8dccde7d0b7c581", null ],
+    [ "a_fpga_temp_5204", "a00084.html#ga33753c211b3eb4901b9788579a127ecc", null ],
+    [ "a_board_temp_5204", "a00084.html#gad4732bceb8c59a3cdd5a094587f670f7", null ],
+    [ "a_tdc_temp_5204", "a00084.html#gad13ff6536950eb390ebd28e87f63ee11", null ]
 ];

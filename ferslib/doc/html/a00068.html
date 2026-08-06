@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="caen_logo.svg"/></td>
   <td id="projectalign">
-   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;release/v1.3.0 (fa48f01b)</span>
+   <div id="projectname">CAEN FERS Library<span id="projectnumber">&#160;v2.2.1</span>
    </div>
    <div id="projectbrief">SDK for FERS systems</div>
   </td>
@@ -168,6 +168,18 @@ Macros</h2></td></tr>
 <tr class="separator:ae54188b3c701a635f09b41719326378c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a75adfee47048ddaab38b114dfd1bf5a0" id="r_a75adfee47048ddaab38b114dfd1bf5a0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75adfee47048ddaab38b114dfd1bf5a0">VR_IO_PPS_SOURCE</a>&#160;&#160;&#160;25</td></tr>
 <tr class="separator:a75adfee47048ddaab38b114dfd1bf5a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d9d19e2e6e7bba56b73afb21338b3b3" id="r_a8d9d19e2e6e7bba56b73afb21338b3b3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d9d19e2e6e7bba56b73afb21338b3b3">VR_PPS_DISABLE</a>&#160;&#160;&#160;5</td></tr>
+<tr class="separator:a8d9d19e2e6e7bba56b73afb21338b3b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b8c38b554a8c8207fc05be88f7aaad3" id="r_a5b8c38b554a8c8207fc05be88f7aaad3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b8c38b554a8c8207fc05be88f7aaad3">VR_PPS_GPS</a>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:a5b8c38b554a8c8207fc05be88f7aaad3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67ec02bc87adb87e980ccdd7a8771c16" id="r_a67ec02bc87adb87e980ccdd7a8771c16"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67ec02bc87adb87e980ccdd7a8771c16">VR_PPS_SYNC_A</a>&#160;&#160;&#160;1</td></tr>
+<tr class="separator:a67ec02bc87adb87e980ccdd7a8771c16"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a90930120d48758ce4fe4499b6bce473b" id="r_a90930120d48758ce4fe4499b6bce473b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90930120d48758ce4fe4499b6bce473b">VR_PPS_SYNC_B</a>&#160;&#160;&#160;2</td></tr>
+<tr class="separator:a90930120d48758ce4fe4499b6bce473b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0239d859e1025c3835267b1c85a6111c" id="r_a0239d859e1025c3835267b1c85a6111c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0239d859e1025c3835267b1c85a6111c">VR_PPS_SYNC_C</a>&#160;&#160;&#160;3</td></tr>
+<tr class="separator:a0239d859e1025c3835267b1c85a6111c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a042f9d0ecf0f4d705da55df00c31aa32" id="r_a042f9d0ecf0f4d705da55df00c31aa32"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a042f9d0ecf0f4d705da55df00c31aa32">VR_PPS_RB</a>&#160;&#160;&#160;4</td></tr>
+<tr class="separator:a042f9d0ecf0f4d705da55df00c31aa32"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa7d25a41183e47036179df5b85b936c4" id="r_aa7d25a41183e47036179df5b85b936c4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7d25a41183e47036179df5b85b936c4">VR_IO_PLL_STATUS</a>&#160;&#160;&#160;26</td></tr>
 <tr class="separator:aa7d25a41183e47036179df5b85b936c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa6cc8dd35ede09dfdbf97a3718fdee2b" id="r_aa6cc8dd35ede09dfdbf97a3718fdee2b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6cc8dd35ede09dfdbf97a3718fdee2b">VR_IO_LED_TEST_1</a>&#160;&#160;&#160;27</td></tr>
@@ -182,6 +194,26 @@ Macros</h2></td></tr>
 <tr class="separator:a1fbd29891da4e84f8059a73df0218a23"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3bdf28ad97fa813e1e8ca234aab0d6b6" id="r_a3bdf28ad97fa813e1e8ca234aab0d6b6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bdf28ad97fa813e1e8ca234aab0d6b6">VR_IO_DEBUG</a>&#160;&#160;&#160;32</td></tr>
 <tr class="separator:a3bdf28ad97fa813e1e8ca234aab0d6b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a659bbbf9185886aa3e56314c47639f9f" id="r_a659bbbf9185886aa3e56314c47639f9f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a659bbbf9185886aa3e56314c47639f9f">VR_IO_CMD</a>&#160;&#160;&#160;33</td></tr>
+<tr class="separator:a659bbbf9185886aa3e56314c47639f9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a192d6b7640f48fbe9b87c0e992a3234b" id="r_a192d6b7640f48fbe9b87c0e992a3234b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a192d6b7640f48fbe9b87c0e992a3234b">VR_SET_TARGET_EPOCH</a>&#160;&#160;&#160;34</td></tr>
+<tr class="separator:a192d6b7640f48fbe9b87c0e992a3234b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4bfa5d5de3043442262cbc5a00cc41e0" id="r_a4bfa5d5de3043442262cbc5a00cc41e0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bfa5d5de3043442262cbc5a00cc41e0">VR_GET_EPOCH_FPGA</a>&#160;&#160;&#160;35</td></tr>
+<tr class="separator:a4bfa5d5de3043442262cbc5a00cc41e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a224028ba955e57885fca49fc3c9bbe72" id="r_a224028ba955e57885fca49fc3c9bbe72"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a224028ba955e57885fca49fc3c9bbe72">VR_GET_EPOCH_GPS</a>&#160;&#160;&#160;36</td></tr>
+<tr class="separator:a224028ba955e57885fca49fc3c9bbe72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5b4bd88cc2a4dec45a41f1550c60e3d" id="r_ab5b4bd88cc2a4dec45a41f1550c60e3d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5b4bd88cc2a4dec45a41f1550c60e3d">VR_GET_PPS_FPGA</a>&#160;&#160;&#160;37</td></tr>
+<tr class="separator:ab5b4bd88cc2a4dec45a41f1550c60e3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4086c754ed58b0224964c388dee7232d" id="r_a4086c754ed58b0224964c388dee7232d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4086c754ed58b0224964c388dee7232d">VR_GPS_STATUS</a>&#160;&#160;&#160;38</td></tr>
+<tr class="separator:a4086c754ed58b0224964c388dee7232d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64619278cdcf3736e9b7fa1bec7d98f3" id="r_a64619278cdcf3736e9b7fa1bec7d98f3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64619278cdcf3736e9b7fa1bec7d98f3">VR_GPS_LAT</a>&#160;&#160;&#160;39</td></tr>
+<tr class="separator:a64619278cdcf3736e9b7fa1bec7d98f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcf4eeb88b2cbf2c82aaccdffff105b3" id="r_abcf4eeb88b2cbf2c82aaccdffff105b3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abcf4eeb88b2cbf2c82aaccdffff105b3">VR_GPS_LONG</a>&#160;&#160;&#160;40</td></tr>
+<tr class="separator:abcf4eeb88b2cbf2c82aaccdffff105b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3fc7a9a7c46b7afe5095e00a261ced8d" id="r_a3fc7a9a7c46b7afe5095e00a261ced8d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fc7a9a7c46b7afe5095e00a261ced8d">VR_GPS_ALT</a>&#160;&#160;&#160;41</td></tr>
+<tr class="separator:a3fc7a9a7c46b7afe5095e00a261ced8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e186dd342ba44908e535bb0f342593b" id="r_a9e186dd342ba44908e535bb0f342593b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e186dd342ba44908e535bb0f342593b">VR_GPS_SPEED</a>&#160;&#160;&#160;42</td></tr>
+<tr class="separator:a9e186dd342ba44908e535bb0f342593b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88037aa2e84881761f781b1a36bc4749" id="r_a88037aa2e84881761f781b1a36bc4749"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88037aa2e84881761f781b1a36bc4749">VR_IO_SYNCSOURCE_ZERO</a>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:a88037aa2e84881761f781b1a36bc4749"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83e2809f70e7853c73ed3bd917842b6c" id="r_a83e2809f70e7853c73ed3bd917842b6c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83e2809f70e7853c73ed3bd917842b6c">VR_IO_SYNCSOURCE_SW_PULSE</a>&#160;&#160;&#160;1</td></tr>
@@ -196,18 +228,22 @@ Macros</h2></td></tr>
 <tr class="separator:af713dfc396001219d64db802fad94bc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a652795faa09e82e24d91a58945debc82" id="r_a652795faa09e82e24d91a58945debc82"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a652795faa09e82e24d91a58945debc82">VR_IO_SYNCSOURCE_RB</a>&#160;&#160;&#160;6</td></tr>
 <tr class="separator:a652795faa09e82e24d91a58945debc82"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a572482c947bc124a841254dfdf4b3eb7" id="r_a572482c947bc124a841254dfdf4b3eb7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a572482c947bc124a841254dfdf4b3eb7">VR_IO_SYNCSOURCE_GPS_PPS</a>&#160;&#160;&#160;7</td></tr>
-<tr class="separator:a572482c947bc124a841254dfdf4b3eb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae94331737d1ec1bc842cfce0da67093f" id="r_ae94331737d1ec1bc842cfce0da67093f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae94331737d1ec1bc842cfce0da67093f">VR_IO_SYNCSOURCE_GPS_START</a>&#160;&#160;&#160;7</td></tr>
+<tr class="separator:ae94331737d1ec1bc842cfce0da67093f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad672f9055b572e0e7a20131ae7c30efe" id="r_ad672f9055b572e0e7a20131ae7c30efe"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad672f9055b572e0e7a20131ae7c30efe">VR_IO_SYNCSOURCE_CLK_REF</a>&#160;&#160;&#160;8</td></tr>
 <tr class="separator:ad672f9055b572e0e7a20131ae7c30efe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88abffc41d7d9583f18c02e0891c7b3e" id="r_a88abffc41d7d9583f18c02e0891c7b3e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88abffc41d7d9583f18c02e0891c7b3e">VR_IO_SYNCSOURCE_SYNCB</a>&#160;&#160;&#160;9</td></tr>
+<tr class="separator:a88abffc41d7d9583f18c02e0891c7b3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcf0a9d88ee9c2b9c6d4f51348c9739f" id="r_adcf0a9d88ee9c2b9c6d4f51348c9739f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcf0a9d88ee9c2b9c6d4f51348c9739f">VR_IO_SYNCSOURCE_DELAY</a>&#160;&#160;&#160;10</td></tr>
+<tr class="separator:adcf0a9d88ee9c2b9c6d4f51348c9739f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab58c84817c7578b36b812dba1b44e8df" id="r_ab58c84817c7578b36b812dba1b44e8df"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab58c84817c7578b36b812dba1b44e8df">VR_IO_BOARD_MODE_MASTER</a>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:ab58c84817c7578b36b812dba1b44e8df"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a172b360043a21abf8c0c283d6535e0a4" id="r_a172b360043a21abf8c0c283d6535e0a4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a172b360043a21abf8c0c283d6535e0a4">VR_IO_BOARD_MODE_SLAVE</a>&#160;&#160;&#160;1</td></tr>
 <tr class="separator:a172b360043a21abf8c0c283d6535e0a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a34bf2f38261be9fc1a8035a53acdbfc2" id="r_a34bf2f38261be9fc1a8035a53acdbfc2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34bf2f38261be9fc1a8035a53acdbfc2">VR_IO_STANDARD_IO_NIM</a>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:a34bf2f38261be9fc1a8035a53acdbfc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a79fd20fd6bd949203df55b5ea2543080" id="r_a79fd20fd6bd949203df55b5ea2543080"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79fd20fd6bd949203df55b5ea2543080">VR_IO_STANDARD_IO_TLL</a>&#160;&#160;&#160;1</td></tr>
-<tr class="separator:a79fd20fd6bd949203df55b5ea2543080"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aabfcd7a3554d85c56636e0a86ec63efc" id="r_aabfcd7a3554d85c56636e0a86ec63efc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabfcd7a3554d85c56636e0a86ec63efc">VR_IO_STANDARD_IO_TTL</a>&#160;&#160;&#160;1</td></tr>
+<tr class="separator:aabfcd7a3554d85c56636e0a86ec63efc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad2ccb19e35317c6afc564b0992f3ad3" id="r_aad2ccb19e35317c6afc564b0992f3ad3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad2ccb19e35317c6afc564b0992f3ad3">VR_IO_DIRECTION_OUT</a>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:aad2ccb19e35317c6afc564b0992f3ad3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0c02d71ed0595109d6ea6f5d99001f58" id="r_a0c02d71ed0595109d6ea6f5d99001f58"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c02d71ed0595109d6ea6f5d99001f58">VR_IO_DIRECTION_IN_R50</a>&#160;&#160;&#160;1</td></tr>
@@ -236,13 +272,13 @@ Macros</h2></td></tr>
 <tr class="separator:a86f5f42685226d758c93944b21e36a89"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb2bbb5f95ae5b888c5a10af587d6727" id="r_afb2bbb5f95ae5b888c5a10af587d6727"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb2bbb5f95ae5b888c5a10af587d6727">VR_IO_FUNCTION_ZERO</a>&#160;&#160;&#160;15</td></tr>
 <tr class="separator:afb2bbb5f95ae5b888c5a10af587d6727"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98f1148624d607b578ea6d73c672fe8c" id="r_a98f1148624d607b578ea6d73c672fe8c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98f1148624d607b578ea6d73c672fe8c">VR_IO_CLKSOURCE_INTERNAL</a>&#160;&#160;&#160;0</td></tr>
+<tr class="memitem:a98f1148624d607b578ea6d73c672fe8c" id="r_a98f1148624d607b578ea6d73c672fe8c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98f1148624d607b578ea6d73c672fe8c">VR_IO_CLKSOURCE_INTERNAL</a>&#160;&#160;&#160;5</td></tr>
 <tr class="separator:a98f1148624d607b578ea6d73c672fe8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab9a205bb66c1dc8cd5045792b1c4d812" id="r_ab9a205bb66c1dc8cd5045792b1c4d812"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9a205bb66c1dc8cd5045792b1c4d812">VR_IO_CLKSOURCE_LEMO</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:ab9a205bb66c1dc8cd5045792b1c4d812" id="r_ab9a205bb66c1dc8cd5045792b1c4d812"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9a205bb66c1dc8cd5045792b1c4d812">VR_IO_CLKSOURCE_LEMO</a>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:ab9a205bb66c1dc8cd5045792b1c4d812"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a31bbe837f77a51caa5b1f6ab4042a5c3" id="r_a31bbe837f77a51caa5b1f6ab4042a5c3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31bbe837f77a51caa5b1f6ab4042a5c3">VR_IO_CLKSOURCE_SYNC</a>&#160;&#160;&#160;2</td></tr>
+<tr class="memitem:a31bbe837f77a51caa5b1f6ab4042a5c3" id="r_a31bbe837f77a51caa5b1f6ab4042a5c3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31bbe837f77a51caa5b1f6ab4042a5c3">VR_IO_CLKSOURCE_SYNC</a>&#160;&#160;&#160;1</td></tr>
 <tr class="separator:a31bbe837f77a51caa5b1f6ab4042a5c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afad626457c38d06e3173c90e045a6c23" id="r_afad626457c38d06e3173c90e045a6c23"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afad626457c38d06e3173c90e045a6c23">VR_IO_CLKSOURCE_RA</a>&#160;&#160;&#160;3</td></tr>
+<tr class="memitem:afad626457c38d06e3173c90e045a6c23" id="r_afad626457c38d06e3173c90e045a6c23"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afad626457c38d06e3173c90e045a6c23">VR_IO_CLKSOURCE_RA</a>&#160;&#160;&#160;4</td></tr>
 <tr class="separator:afad626457c38d06e3173c90e045a6c23"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad7158c4c7a5c2815fd487886322168f8" id="r_ad7158c4c7a5c2815fd487886322168f8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7158c4c7a5c2815fd487886322168f8">VR_DPROBE_MON_TX_SYNC_SHORT</a>&#160;&#160;&#160;0x01</td></tr>
 <tr class="memdesc:ad7158c4c7a5c2815fd487886322168f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">sending periodic synch (short)  <br /></td></tr>
@@ -349,6 +385,100 @@ Macros</h2></td></tr>
 <tr class="memitem:a6531dce86b46faac7b7411348d1cbef3" id="r_a6531dce86b46faac7b7411348d1cbef3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6531dce86b46faac7b7411348d1cbef3">VR_DPROBE_MON_AXSM_PENDING_REG</a>&#160;&#160;&#160;0x35</td></tr>
 <tr class="memdesc:a6531dce86b46faac7b7411348d1cbef3"><td class="mdescLeft">&#160;</td><td class="mdescRight">pending send register  <br /></td></tr>
 <tr class="separator:a6531dce86b46faac7b7411348d1cbef3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7743d489081b2086510bdb83b50bf880" id="r_a7743d489081b2086510bdb83b50bf880"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7743d489081b2086510bdb83b50bf880">VR_IO_CMD_F_A</a>&#160;&#160;&#160;0x0</td></tr>
+<tr class="separator:a7743d489081b2086510bdb83b50bf880"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac178548d5453b24fd3f5954c3b66a87a" id="r_ac178548d5453b24fd3f5954c3b66a87a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac178548d5453b24fd3f5954c3b66a87a">VR_IO_CMD_F_B</a>&#160;&#160;&#160;0x1</td></tr>
+<tr class="separator:ac178548d5453b24fd3f5954c3b66a87a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62e725475db4e0d6146c3186febf4f63" id="r_a62e725475db4e0d6146c3186febf4f63"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62e725475db4e0d6146c3186febf4f63">VR_IO_CMD_R_A</a>&#160;&#160;&#160;0x2</td></tr>
+<tr class="separator:a62e725475db4e0d6146c3186febf4f63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67a31a12b541240bd7e70b1ff7995213" id="r_a67a31a12b541240bd7e70b1ff7995213"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67a31a12b541240bd7e70b1ff7995213">VR_IO_CMD_R_B</a>&#160;&#160;&#160;0x3</td></tr>
+<tr class="separator:a67a31a12b541240bd7e70b1ff7995213"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92688354b46bee266885971d8152b138" id="r_a92688354b46bee266885971d8152b138"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92688354b46bee266885971d8152b138">VR_IO_CMD_F_IN</a>&#160;&#160;&#160;0x4</td></tr>
+<tr class="separator:a92688354b46bee266885971d8152b138"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76390948fe5098ca01ce19103dd47cba" id="r_a76390948fe5098ca01ce19103dd47cba"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76390948fe5098ca01ce19103dd47cba">VR_IO_CMD_SYNC_A</a>&#160;&#160;&#160;0x5</td></tr>
+<tr class="separator:a76390948fe5098ca01ce19103dd47cba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30d0d9040a4fcc9f2d6fd7aed2b9faa7" id="r_a30d0d9040a4fcc9f2d6fd7aed2b9faa7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30d0d9040a4fcc9f2d6fd7aed2b9faa7">VR_IO_CMD_SYNC_B</a>&#160;&#160;&#160;0x6</td></tr>
+<tr class="separator:a30d0d9040a4fcc9f2d6fd7aed2b9faa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c89ea5a5df888bf65483dc654198383" id="r_a3c89ea5a5df888bf65483dc654198383"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c89ea5a5df888bf65483dc654198383">VR_IO_CMD_SYNC_C</a>&#160;&#160;&#160;0x7</td></tr>
+<tr class="separator:a3c89ea5a5df888bf65483dc654198383"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea7ad616b2f1ee80e4e9a522cdb23155" id="r_aea7ad616b2f1ee80e4e9a522cdb23155"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea7ad616b2f1ee80e4e9a522cdb23155">VR_IO_CMD_GPS_PPS</a>&#160;&#160;&#160;0x8</td></tr>
+<tr class="separator:aea7ad616b2f1ee80e4e9a522cdb23155"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae47f7c3b7db959496f8707f379537a0c" id="r_ae47f7c3b7db959496f8707f379537a0c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae47f7c3b7db959496f8707f379537a0c">VR_IO_CMD_OR_F_IN</a>&#160;&#160;&#160;0x9</td></tr>
+<tr class="separator:ae47f7c3b7db959496f8707f379537a0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af987e6011c705e891c176863292c0071" id="r_af987e6011c705e891c176863292c0071"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af987e6011c705e891c176863292c0071">VR_IO_CMD_AND_F_IN</a>&#160;&#160;&#160;0xA</td></tr>
+<tr class="separator:af987e6011c705e891c176863292c0071"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade905432c60ee1b90c38560e48f357e7" id="r_ade905432c60ee1b90c38560e48f357e7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade905432c60ee1b90c38560e48f357e7">VR_IO_CMD_MAJ_F_IN</a>&#160;&#160;&#160;0xB</td></tr>
+<tr class="separator:ade905432c60ee1b90c38560e48f357e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a236beffa29bbc484cc16f4d7cea3d1" id="r_a6a236beffa29bbc484cc16f4d7cea3d1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a236beffa29bbc484cc16f4d7cea3d1">VR_IO_CMD_TEST_PULSE</a>&#160;&#160;&#160;0xC</td></tr>
+<tr class="separator:a6a236beffa29bbc484cc16f4d7cea3d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5bef873bf38f1982a00df017e4851b9d" id="r_a5bef873bf38f1982a00df017e4851b9d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5bef873bf38f1982a00df017e4851b9d">VR_IO_CMD_SYNC</a>&#160;&#160;&#160;0xF</td></tr>
+<tr class="separator:a5bef873bf38f1982a00df017e4851b9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab16b36ce67452eda95bff568d78e1cd4" id="r_ab16b36ce67452eda95bff568d78e1cd4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab16b36ce67452eda95bff568d78e1cd4">VR_IO_CMD_GPS_PULSE</a>&#160;&#160;&#160;0xE</td></tr>
+<tr class="separator:ab16b36ce67452eda95bff568d78e1cd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6b8a71a8cf31a375f497b5b443a0f6c" id="r_aa6b8a71a8cf31a375f497b5b443a0f6c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6b8a71a8cf31a375f497b5b443a0f6c">VR_ERROR_K_CH0</a>&#160;&#160;&#160;43</td></tr>
+<tr class="separator:aa6b8a71a8cf31a375f497b5b443a0f6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa50a944e6e12fd850fa9ffa64e7c314f" id="r_aa50a944e6e12fd850fa9ffa64e7c314f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa50a944e6e12fd850fa9ffa64e7c314f">VR_ERROR_K_CH1</a>&#160;&#160;&#160;44</td></tr>
+<tr class="separator:aa50a944e6e12fd850fa9ffa64e7c314f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62726cb0f1fffc5e35d31f051781b706" id="r_a62726cb0f1fffc5e35d31f051781b706"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62726cb0f1fffc5e35d31f051781b706">VR_ERROR_K_CH2</a>&#160;&#160;&#160;45</td></tr>
+<tr class="separator:a62726cb0f1fffc5e35d31f051781b706"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22d25e19ba9183ca43d0a3c9328f8f9f" id="r_a22d25e19ba9183ca43d0a3c9328f8f9f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22d25e19ba9183ca43d0a3c9328f8f9f">VR_ERROR_K_CH3</a>&#160;&#160;&#160;46</td></tr>
+<tr class="separator:a22d25e19ba9183ca43d0a3c9328f8f9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ae8bf0601ff95ba90c721acb2f0ad90" id="r_a9ae8bf0601ff95ba90c721acb2f0ad90"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ae8bf0601ff95ba90c721acb2f0ad90">VR_ERROR_K_CH4</a>&#160;&#160;&#160;47</td></tr>
+<tr class="separator:a9ae8bf0601ff95ba90c721acb2f0ad90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af930f6e91a8aa4dc464e5c063dafa815" id="r_af930f6e91a8aa4dc464e5c063dafa815"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af930f6e91a8aa4dc464e5c063dafa815">VR_ERROR_K_CH5</a>&#160;&#160;&#160;48</td></tr>
+<tr class="separator:af930f6e91a8aa4dc464e5c063dafa815"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1640a23c5d5ae67bface7617adfb221f" id="r_a1640a23c5d5ae67bface7617adfb221f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1640a23c5d5ae67bface7617adfb221f">VR_ERROR_K_CH6</a>&#160;&#160;&#160;49</td></tr>
+<tr class="separator:a1640a23c5d5ae67bface7617adfb221f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9184b80c3dfec1c24681e849c2a837ff" id="r_a9184b80c3dfec1c24681e849c2a837ff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9184b80c3dfec1c24681e849c2a837ff">VR_ERROR_K_CH7</a>&#160;&#160;&#160;50</td></tr>
+<tr class="separator:a9184b80c3dfec1c24681e849c2a837ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4947baff19a64967317d0135b558c553" id="r_a4947baff19a64967317d0135b558c553"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4947baff19a64967317d0135b558c553">VR_CRC_ERROR_REGS_CH0</a>&#160;&#160;&#160;51</td></tr>
+<tr class="separator:a4947baff19a64967317d0135b558c553"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcfde470ad504328e62a838ee7929b77" id="r_adcfde470ad504328e62a838ee7929b77"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcfde470ad504328e62a838ee7929b77">VR_CRC_ERROR_REGS_CH1</a>&#160;&#160;&#160;52</td></tr>
+<tr class="separator:adcfde470ad504328e62a838ee7929b77"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a117bed5fd965aa8a77158c2d4044cc" id="r_a7a117bed5fd965aa8a77158c2d4044cc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a117bed5fd965aa8a77158c2d4044cc">VR_CRC_ERROR_REGS_CH2</a>&#160;&#160;&#160;53</td></tr>
+<tr class="separator:a7a117bed5fd965aa8a77158c2d4044cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d326971a1ce8b59a013ad7ecff1e90c" id="r_a4d326971a1ce8b59a013ad7ecff1e90c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d326971a1ce8b59a013ad7ecff1e90c">VR_CRC_ERROR_REGS_CH3</a>&#160;&#160;&#160;54</td></tr>
+<tr class="separator:a4d326971a1ce8b59a013ad7ecff1e90c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae547a1d1507f79fcb102df39ab199591" id="r_ae547a1d1507f79fcb102df39ab199591"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae547a1d1507f79fcb102df39ab199591">VR_CRC_ERROR_REGS_CH4</a>&#160;&#160;&#160;55</td></tr>
+<tr class="separator:ae547a1d1507f79fcb102df39ab199591"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b244f0ccd4503c9d6fad6b6e5871440" id="r_a1b244f0ccd4503c9d6fad6b6e5871440"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b244f0ccd4503c9d6fad6b6e5871440">VR_CRC_ERROR_REGS_CH5</a>&#160;&#160;&#160;56</td></tr>
+<tr class="separator:a1b244f0ccd4503c9d6fad6b6e5871440"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac96bd9086f72ea143dcf997fa327927" id="r_aac96bd9086f72ea143dcf997fa327927"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac96bd9086f72ea143dcf997fa327927">VR_CRC_ERROR_REGS_CH6</a>&#160;&#160;&#160;57</td></tr>
+<tr class="separator:aac96bd9086f72ea143dcf997fa327927"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7059626cdae8fdfdf0467c95b7f4846" id="r_ae7059626cdae8fdfdf0467c95b7f4846"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7059626cdae8fdfdf0467c95b7f4846">VR_CRC_ERROR_REGS_CH7</a>&#160;&#160;&#160;58</td></tr>
+<tr class="separator:ae7059626cdae8fdfdf0467c95b7f4846"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a98833b73d4a0fd9e19feca712d238f" id="r_a8a98833b73d4a0fd9e19feca712d238f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a98833b73d4a0fd9e19feca712d238f">VR_CRC_ERROR_DATA_CH0</a>&#160;&#160;&#160;59</td></tr>
+<tr class="separator:a8a98833b73d4a0fd9e19feca712d238f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7aed52bc34af17d4cbc8d2844b0c18a8" id="r_a7aed52bc34af17d4cbc8d2844b0c18a8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7aed52bc34af17d4cbc8d2844b0c18a8">VR_CRC_ERROR_DATA_CH1</a>&#160;&#160;&#160;60</td></tr>
+<tr class="separator:a7aed52bc34af17d4cbc8d2844b0c18a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11176e5a25b35ec73b37aac74d063a42" id="r_a11176e5a25b35ec73b37aac74d063a42"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11176e5a25b35ec73b37aac74d063a42">VR_CRC_ERROR_DATA_CH2</a>&#160;&#160;&#160;61</td></tr>
+<tr class="separator:a11176e5a25b35ec73b37aac74d063a42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeda8cdaff12775aaf9d0f6c7645ba2e4" id="r_aeda8cdaff12775aaf9d0f6c7645ba2e4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeda8cdaff12775aaf9d0f6c7645ba2e4">VR_CRC_ERROR_DATA_CH3</a>&#160;&#160;&#160;62</td></tr>
+<tr class="separator:aeda8cdaff12775aaf9d0f6c7645ba2e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a074146547e7884af30060556688fe07d" id="r_a074146547e7884af30060556688fe07d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a074146547e7884af30060556688fe07d">VR_CRC_ERROR_DATA_CH4</a>&#160;&#160;&#160;63</td></tr>
+<tr class="separator:a074146547e7884af30060556688fe07d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a409f6d185050a29c15cccafaf39f7667" id="r_a409f6d185050a29c15cccafaf39f7667"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a409f6d185050a29c15cccafaf39f7667">VR_CRC_ERROR_DATA_CH5</a>&#160;&#160;&#160;64</td></tr>
+<tr class="separator:a409f6d185050a29c15cccafaf39f7667"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a195f4914a19c50905e16043756bf5c79" id="r_a195f4914a19c50905e16043756bf5c79"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a195f4914a19c50905e16043756bf5c79">VR_CRC_ERROR_DATA_CH6</a>&#160;&#160;&#160;65</td></tr>
+<tr class="separator:a195f4914a19c50905e16043756bf5c79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ade2c6a0bf1ee09428d5bb01815ee84" id="r_a1ade2c6a0bf1ee09428d5bb01815ee84"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ade2c6a0bf1ee09428d5bb01815ee84">VR_CRC_ERROR_DATA_CH7</a>&#160;&#160;&#160;66</td></tr>
+<tr class="separator:a1ade2c6a0bf1ee09428d5bb01815ee84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b9d103b4778ac2569bc4f319a28ee07" id="r_a5b9d103b4778ac2569bc4f319a28ee07"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b9d103b4778ac2569bc4f319a28ee07">VR_PROTOCOL_ERROR_REGS_CH0</a>&#160;&#160;&#160;67</td></tr>
+<tr class="separator:a5b9d103b4778ac2569bc4f319a28ee07"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83b7c757f3186181825ae0db8ff0f7d0" id="r_a83b7c757f3186181825ae0db8ff0f7d0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83b7c757f3186181825ae0db8ff0f7d0">VR_PROTOCOL_ERROR_REGS_CH1</a>&#160;&#160;&#160;68</td></tr>
+<tr class="separator:a83b7c757f3186181825ae0db8ff0f7d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a388573da6b6c2f6b59c5a387377b2c13" id="r_a388573da6b6c2f6b59c5a387377b2c13"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a388573da6b6c2f6b59c5a387377b2c13">VR_PROTOCOL_ERROR_REGS_CH2</a>&#160;&#160;&#160;69</td></tr>
+<tr class="separator:a388573da6b6c2f6b59c5a387377b2c13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afedb7547925ef2e12bd8ea883f791814" id="r_afedb7547925ef2e12bd8ea883f791814"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afedb7547925ef2e12bd8ea883f791814">VR_PROTOCOL_ERROR_REGS_CH3</a>&#160;&#160;&#160;70</td></tr>
+<tr class="separator:afedb7547925ef2e12bd8ea883f791814"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c4f72a502f23ca87847d969c56951bf" id="r_a5c4f72a502f23ca87847d969c56951bf"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c4f72a502f23ca87847d969c56951bf">VR_PROTOCOL_ERROR_REGS_CH4</a>&#160;&#160;&#160;71</td></tr>
+<tr class="separator:a5c4f72a502f23ca87847d969c56951bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37540ea468289bd255cbbb642b8ab3f7" id="r_a37540ea468289bd255cbbb642b8ab3f7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37540ea468289bd255cbbb642b8ab3f7">VR_PROTOCOL_ERROR_REGS_CH5</a>&#160;&#160;&#160;72</td></tr>
+<tr class="separator:a37540ea468289bd255cbbb642b8ab3f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8f91627065c76d66a1e8ffd9d0e74e4" id="r_af8f91627065c76d66a1e8ffd9d0e74e4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8f91627065c76d66a1e8ffd9d0e74e4">VR_PROTOCOL_ERROR_REGS_CH6</a>&#160;&#160;&#160;73</td></tr>
+<tr class="separator:af8f91627065c76d66a1e8ffd9d0e74e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3208fbde1f9a71ac4c5df5cd40cdb1c3" id="r_a3208fbde1f9a71ac4c5df5cd40cdb1c3"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3208fbde1f9a71ac4c5df5cd40cdb1c3">VR_PROTOCOL_ERROR_REGS_CH7</a>&#160;&#160;&#160;74</td></tr>
+<tr class="separator:a3208fbde1f9a71ac4c5df5cd40cdb1c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a239711b1b940852fce82e82de6eecfc8" id="r_a239711b1b940852fce82e82de6eecfc8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a239711b1b940852fce82e82de6eecfc8">CNC_STATUS_INVALID_CHAIN</a>&#160;&#160;&#160;1</td></tr>
 <tr class="separator:a239711b1b940852fce82e82de6eecfc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d24ab38abd6ef39325b772a9d356707" id="r_a4d24ab38abd6ef39325b772a9d356707"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d24ab38abd6ef39325b772a9d356707">CNC_STATUS_INVALID_BOARD</a>&#160;&#160;&#160;2</td></tr>
@@ -840,6 +970,102 @@ Macros</h2></td></tr>
 
 </div>
 </div>
+<a id="a8d9d19e2e6e7bba56b73afb21338b3b3" name="a8d9d19e2e6e7bba56b73afb21338b3b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d9d19e2e6e7bba56b73afb21338b3b3">&#9670;&#160;</a></span>VR_PPS_DISABLE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PPS_DISABLE&#160;&#160;&#160;5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00051">51</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a5b8c38b554a8c8207fc05be88f7aaad3" name="a5b8c38b554a8c8207fc05be88f7aaad3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b8c38b554a8c8207fc05be88f7aaad3">&#9670;&#160;</a></span>VR_PPS_GPS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PPS_GPS&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00052">52</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a67ec02bc87adb87e980ccdd7a8771c16" name="a67ec02bc87adb87e980ccdd7a8771c16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67ec02bc87adb87e980ccdd7a8771c16">&#9670;&#160;</a></span>VR_PPS_SYNC_A</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PPS_SYNC_A&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00053">53</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a90930120d48758ce4fe4499b6bce473b" name="a90930120d48758ce4fe4499b6bce473b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90930120d48758ce4fe4499b6bce473b">&#9670;&#160;</a></span>VR_PPS_SYNC_B</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PPS_SYNC_B&#160;&#160;&#160;2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00054">54</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a0239d859e1025c3835267b1c85a6111c" name="a0239d859e1025c3835267b1c85a6111c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0239d859e1025c3835267b1c85a6111c">&#9670;&#160;</a></span>VR_PPS_SYNC_C</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PPS_SYNC_C&#160;&#160;&#160;3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00055">55</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a042f9d0ecf0f4d705da55df00c31aa32" name="a042f9d0ecf0f4d705da55df00c31aa32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a042f9d0ecf0f4d705da55df00c31aa32">&#9670;&#160;</a></span>VR_PPS_RB</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PPS_RB&#160;&#160;&#160;4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00056">56</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
 <a id="aa7d25a41183e47036179df5b85b936c4" name="aa7d25a41183e47036179df5b85b936c4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa7d25a41183e47036179df5b85b936c4">&#9670;&#160;</a></span>VR_IO_PLL_STATUS</h2>
 
@@ -852,7 +1078,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00050">50</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00059">59</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -868,7 +1094,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00051">51</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00060">60</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -884,7 +1110,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00052">52</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00061">61</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -900,7 +1126,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00053">53</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00062">62</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -916,7 +1142,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00054">54</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00063">63</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -932,7 +1158,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00055">55</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00064">64</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -948,7 +1174,167 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00056">56</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00065">65</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a659bbbf9185886aa3e56314c47639f9f" name="a659bbbf9185886aa3e56314c47639f9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a659bbbf9185886aa3e56314c47639f9f">&#9670;&#160;</a></span>VR_IO_CMD</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD&#160;&#160;&#160;33</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00066">66</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a192d6b7640f48fbe9b87c0e992a3234b" name="a192d6b7640f48fbe9b87c0e992a3234b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a192d6b7640f48fbe9b87c0e992a3234b">&#9670;&#160;</a></span>VR_SET_TARGET_EPOCH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_SET_TARGET_EPOCH&#160;&#160;&#160;34</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00092">92</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a4bfa5d5de3043442262cbc5a00cc41e0" name="a4bfa5d5de3043442262cbc5a00cc41e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bfa5d5de3043442262cbc5a00cc41e0">&#9670;&#160;</a></span>VR_GET_EPOCH_FPGA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GET_EPOCH_FPGA&#160;&#160;&#160;35</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00095">95</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a224028ba955e57885fca49fc3c9bbe72" name="a224028ba955e57885fca49fc3c9bbe72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a224028ba955e57885fca49fc3c9bbe72">&#9670;&#160;</a></span>VR_GET_EPOCH_GPS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GET_EPOCH_GPS&#160;&#160;&#160;36</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00096">96</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ab5b4bd88cc2a4dec45a41f1550c60e3d" name="ab5b4bd88cc2a4dec45a41f1550c60e3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5b4bd88cc2a4dec45a41f1550c60e3d">&#9670;&#160;</a></span>VR_GET_PPS_FPGA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GET_PPS_FPGA&#160;&#160;&#160;37</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00097">97</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a4086c754ed58b0224964c388dee7232d" name="a4086c754ed58b0224964c388dee7232d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4086c754ed58b0224964c388dee7232d">&#9670;&#160;</a></span>VR_GPS_STATUS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GPS_STATUS&#160;&#160;&#160;38</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00098">98</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a64619278cdcf3736e9b7fa1bec7d98f3" name="a64619278cdcf3736e9b7fa1bec7d98f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64619278cdcf3736e9b7fa1bec7d98f3">&#9670;&#160;</a></span>VR_GPS_LAT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GPS_LAT&#160;&#160;&#160;39</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00099">99</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="abcf4eeb88b2cbf2c82aaccdffff105b3" name="abcf4eeb88b2cbf2c82aaccdffff105b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcf4eeb88b2cbf2c82aaccdffff105b3">&#9670;&#160;</a></span>VR_GPS_LONG</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GPS_LONG&#160;&#160;&#160;40</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00100">100</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a3fc7a9a7c46b7afe5095e00a261ced8d" name="a3fc7a9a7c46b7afe5095e00a261ced8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fc7a9a7c46b7afe5095e00a261ced8d">&#9670;&#160;</a></span>VR_GPS_ALT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GPS_ALT&#160;&#160;&#160;41</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00101">101</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a9e186dd342ba44908e535bb0f342593b" name="a9e186dd342ba44908e535bb0f342593b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e186dd342ba44908e535bb0f342593b">&#9670;&#160;</a></span>VR_GPS_SPEED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_GPS_SPEED&#160;&#160;&#160;42</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00102">102</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -964,7 +1350,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00060">60</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00105">105</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -980,7 +1366,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00061">61</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00106">106</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -996,7 +1382,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00062">62</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00107">107</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1012,7 +1398,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00063">63</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00108">108</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1028,7 +1414,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00064">64</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00109">109</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1044,7 +1430,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00065">65</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00110">110</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1060,23 +1446,23 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00066">66</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00111">111</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
-<a id="a572482c947bc124a841254dfdf4b3eb7" name="a572482c947bc124a841254dfdf4b3eb7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a572482c947bc124a841254dfdf4b3eb7">&#9670;&#160;</a></span>VR_IO_SYNCSOURCE_GPS_PPS</h2>
+<a id="ae94331737d1ec1bc842cfce0da67093f" name="ae94331737d1ec1bc842cfce0da67093f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae94331737d1ec1bc842cfce0da67093f">&#9670;&#160;</a></span>VR_IO_SYNCSOURCE_GPS_START</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VR_IO_SYNCSOURCE_GPS_PPS&#160;&#160;&#160;7</td>
+          <td class="memname">#define VR_IO_SYNCSOURCE_GPS_START&#160;&#160;&#160;7</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00067">67</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00112">112</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1092,7 +1478,39 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00068">68</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00113">113</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a88abffc41d7d9583f18c02e0891c7b3e" name="a88abffc41d7d9583f18c02e0891c7b3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88abffc41d7d9583f18c02e0891c7b3e">&#9670;&#160;</a></span>VR_IO_SYNCSOURCE_SYNCB</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_SYNCSOURCE_SYNCB&#160;&#160;&#160;9</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00114">114</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="adcf0a9d88ee9c2b9c6d4f51348c9739f" name="adcf0a9d88ee9c2b9c6d4f51348c9739f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcf0a9d88ee9c2b9c6d4f51348c9739f">&#9670;&#160;</a></span>VR_IO_SYNCSOURCE_DELAY</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_SYNCSOURCE_DELAY&#160;&#160;&#160;10</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00115">115</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1108,7 +1526,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00070">70</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00119">119</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1124,7 +1542,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00071">71</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00120">120</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1140,23 +1558,23 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00073">73</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00122">122</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
-<a id="a79fd20fd6bd949203df55b5ea2543080" name="a79fd20fd6bd949203df55b5ea2543080"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79fd20fd6bd949203df55b5ea2543080">&#9670;&#160;</a></span>VR_IO_STANDARD_IO_TLL</h2>
+<a id="aabfcd7a3554d85c56636e0a86ec63efc" name="aabfcd7a3554d85c56636e0a86ec63efc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabfcd7a3554d85c56636e0a86ec63efc">&#9670;&#160;</a></span>VR_IO_STANDARD_IO_TTL</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VR_IO_STANDARD_IO_TLL&#160;&#160;&#160;1</td>
+          <td class="memname">#define VR_IO_STANDARD_IO_TTL&#160;&#160;&#160;1</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00074">74</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00123">123</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1172,7 +1590,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00076">76</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00125">125</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1188,7 +1606,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00077">77</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00126">126</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1204,7 +1622,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00078">78</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00127">127</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1220,7 +1638,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00080">80</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00129">129</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1236,7 +1654,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00081">81</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00130">130</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1252,7 +1670,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00082">82</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00131">131</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1268,7 +1686,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00083">83</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00132">132</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1284,7 +1702,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00084">84</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00133">133</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1300,7 +1718,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00085">85</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00134">134</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1316,7 +1734,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00086">86</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00135">135</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1332,7 +1750,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00087">87</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00136">136</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1348,7 +1766,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00088">88</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00137">137</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1364,7 +1782,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00089">89</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00138">138</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1380,7 +1798,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00090">90</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00139">139</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1391,12 +1809,12 @@ Macros</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VR_IO_CLKSOURCE_INTERNAL&#160;&#160;&#160;0</td>
+          <td class="memname">#define VR_IO_CLKSOURCE_INTERNAL&#160;&#160;&#160;5</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00092">92</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00141">141</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1407,12 +1825,12 @@ Macros</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VR_IO_CLKSOURCE_LEMO&#160;&#160;&#160;1</td>
+          <td class="memname">#define VR_IO_CLKSOURCE_LEMO&#160;&#160;&#160;0</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00093">93</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00142">142</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1423,12 +1841,12 @@ Macros</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VR_IO_CLKSOURCE_SYNC&#160;&#160;&#160;2</td>
+          <td class="memname">#define VR_IO_CLKSOURCE_SYNC&#160;&#160;&#160;1</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00094">94</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00143">143</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1439,12 +1857,12 @@ Macros</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define VR_IO_CLKSOURCE_RA&#160;&#160;&#160;3</td>
+          <td class="memname">#define VR_IO_CLKSOURCE_RA&#160;&#160;&#160;4</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00095">95</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00144">144</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1462,7 +1880,7 @@ Macros</h2></td></tr>
 
 <p>sending periodic synch (short) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00098">98</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00147">147</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1480,7 +1898,7 @@ Macros</h2></td></tr>
 
 <p>link alignment in progress </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00099">99</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00148">148</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1498,7 +1916,7 @@ Macros</h2></td></tr>
 
 <p>sending periodic synch (long) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00100">100</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00149">149</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1516,7 +1934,7 @@ Macros</h2></td></tr>
 
 <p>sending Timing *T0 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00101">101</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00150">150</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1534,7 +1952,7 @@ Macros</h2></td></tr>
 
 <p>FSM low level TX is in the state ready to transmit standard packets (reg/cmd) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00102">102</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00151">151</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1552,7 +1970,7 @@ Macros</h2></td></tr>
 
 <p>FSM low level TX is transmetting last word. </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00103">103</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00152">152</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1570,7 +1988,7 @@ Macros</h2></td></tr>
 
 <p>FSM low level TX is transmetting a standard packets (reg/cmd) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00104">104</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00153">153</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1588,7 +2006,7 @@ Macros</h2></td></tr>
 
 <p>Periodic synch is pending. </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00105">105</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00154">154</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1606,7 +2024,7 @@ Macros</h2></td></tr>
 
 <p>TX fifo full, commands and re access will be lost. </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00106">106</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00155">155</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1624,7 +2042,7 @@ Macros</h2></td></tr>
 
 <p>tvalid fifo tx </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00107">107</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00156">156</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1642,7 +2060,7 @@ Macros</h2></td></tr>
 
 <p>tready fifo tx </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00108">108</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00157">157</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1660,7 +2078,7 @@ Macros</h2></td></tr>
 
 <p>register cmd interface busy </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00109">109</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00158">158</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1678,7 +2096,7 @@ Macros</h2></td></tr>
 
 <p>data to write </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00110">110</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00159">159</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1696,7 +2114,7 @@ Macros</h2></td></tr>
 
 <p>read operation request </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00111">111</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00160">160</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1714,7 +2132,7 @@ Macros</h2></td></tr>
 
 <p>write operation request </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00112">112</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00161">161</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1732,7 +2150,7 @@ Macros</h2></td></tr>
 
 <p>packet commit </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00113">113</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00162">162</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1750,7 +2168,7 @@ Macros</h2></td></tr>
 
 <p>ack to commit request </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00114">114</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00163">163</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1768,7 +2186,7 @@ Macros</h2></td></tr>
 
 <p>nack to commit request </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00115">115</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00164">164</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1786,7 +2204,7 @@ Macros</h2></td></tr>
 
 <p>start incoming data packet </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00116">116</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00165">165</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1804,7 +2222,7 @@ Macros</h2></td></tr>
 
 <p>end incoming data packet </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00117">117</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00166">166</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1822,7 +2240,7 @@ Macros</h2></td></tr>
 
 <p>end of train </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00118">118</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00167">167</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1840,7 +2258,7 @@ Macros</h2></td></tr>
 
 <p>data valid (read) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00119">119</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00168">168</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1858,7 +2276,7 @@ Macros</h2></td></tr>
 
 <p>command interface busy </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00120">120</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00169">169</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1876,7 +2294,7 @@ Macros</h2></td></tr>
 
 <p>sending command from CPU </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00121">121</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00170">170</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1894,7 +2312,7 @@ Macros</h2></td></tr>
 
 <p>request of enumeration </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00122">122</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00171">171</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1912,7 +2330,7 @@ Macros</h2></td></tr>
 
 <p>enumeration completed </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00123">123</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00172">172</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1930,7 +2348,7 @@ Macros</h2></td></tr>
 
 <p>send T0 </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00124">124</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00173">173</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1948,7 +2366,7 @@ Macros</h2></td></tr>
 
 <p>reinitialize link </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00125">125</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00174">174</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1966,7 +2384,7 @@ Macros</h2></td></tr>
 
 <p>readout ready </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00126">126</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00175">175</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -1984,7 +2402,7 @@ Macros</h2></td></tr>
 
 <p>FSM protocol is sending a reg read. </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00127">127</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00176">176</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2002,7 +2420,7 @@ Macros</h2></td></tr>
 
 <p>FSM protocol is sending a reg write. </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00128">128</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00177">177</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2020,7 +2438,7 @@ Macros</h2></td></tr>
 
 <p>FSM protocol is sending a command. </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00129">129</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00178">178</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2038,7 +2456,7 @@ Macros</h2></td></tr>
 
 <p>FSM protocol is sending a token (start of train) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00130">130</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00179">179</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2056,7 +2474,7 @@ Macros</h2></td></tr>
 
 <p>a token is pending (= is circulating) </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00131">131</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00180">180</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2074,7 +2492,759 @@ Macros</h2></td></tr>
 
 <p>pending send register </p>
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00132">132</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00181">181</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a7743d489081b2086510bdb83b50bf880" name="a7743d489081b2086510bdb83b50bf880"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7743d489081b2086510bdb83b50bf880">&#9670;&#160;</a></span>VR_IO_CMD_F_A</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_F_A&#160;&#160;&#160;0x0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00184">184</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ac178548d5453b24fd3f5954c3b66a87a" name="ac178548d5453b24fd3f5954c3b66a87a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac178548d5453b24fd3f5954c3b66a87a">&#9670;&#160;</a></span>VR_IO_CMD_F_B</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_F_B&#160;&#160;&#160;0x1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00185">185</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a62e725475db4e0d6146c3186febf4f63" name="a62e725475db4e0d6146c3186febf4f63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62e725475db4e0d6146c3186febf4f63">&#9670;&#160;</a></span>VR_IO_CMD_R_A</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_R_A&#160;&#160;&#160;0x2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00186">186</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a67a31a12b541240bd7e70b1ff7995213" name="a67a31a12b541240bd7e70b1ff7995213"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67a31a12b541240bd7e70b1ff7995213">&#9670;&#160;</a></span>VR_IO_CMD_R_B</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_R_B&#160;&#160;&#160;0x3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00187">187</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a92688354b46bee266885971d8152b138" name="a92688354b46bee266885971d8152b138"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92688354b46bee266885971d8152b138">&#9670;&#160;</a></span>VR_IO_CMD_F_IN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_F_IN&#160;&#160;&#160;0x4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00188">188</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a76390948fe5098ca01ce19103dd47cba" name="a76390948fe5098ca01ce19103dd47cba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76390948fe5098ca01ce19103dd47cba">&#9670;&#160;</a></span>VR_IO_CMD_SYNC_A</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_SYNC_A&#160;&#160;&#160;0x5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00189">189</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a30d0d9040a4fcc9f2d6fd7aed2b9faa7" name="a30d0d9040a4fcc9f2d6fd7aed2b9faa7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30d0d9040a4fcc9f2d6fd7aed2b9faa7">&#9670;&#160;</a></span>VR_IO_CMD_SYNC_B</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_SYNC_B&#160;&#160;&#160;0x6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00190">190</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a3c89ea5a5df888bf65483dc654198383" name="a3c89ea5a5df888bf65483dc654198383"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c89ea5a5df888bf65483dc654198383">&#9670;&#160;</a></span>VR_IO_CMD_SYNC_C</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_SYNC_C&#160;&#160;&#160;0x7</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00191">191</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="aea7ad616b2f1ee80e4e9a522cdb23155" name="aea7ad616b2f1ee80e4e9a522cdb23155"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea7ad616b2f1ee80e4e9a522cdb23155">&#9670;&#160;</a></span>VR_IO_CMD_GPS_PPS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_GPS_PPS&#160;&#160;&#160;0x8</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00192">192</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ae47f7c3b7db959496f8707f379537a0c" name="ae47f7c3b7db959496f8707f379537a0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae47f7c3b7db959496f8707f379537a0c">&#9670;&#160;</a></span>VR_IO_CMD_OR_F_IN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_OR_F_IN&#160;&#160;&#160;0x9</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00193">193</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="af987e6011c705e891c176863292c0071" name="af987e6011c705e891c176863292c0071"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af987e6011c705e891c176863292c0071">&#9670;&#160;</a></span>VR_IO_CMD_AND_F_IN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_AND_F_IN&#160;&#160;&#160;0xA</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00194">194</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ade905432c60ee1b90c38560e48f357e7" name="ade905432c60ee1b90c38560e48f357e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade905432c60ee1b90c38560e48f357e7">&#9670;&#160;</a></span>VR_IO_CMD_MAJ_F_IN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_MAJ_F_IN&#160;&#160;&#160;0xB</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00195">195</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a6a236beffa29bbc484cc16f4d7cea3d1" name="a6a236beffa29bbc484cc16f4d7cea3d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a236beffa29bbc484cc16f4d7cea3d1">&#9670;&#160;</a></span>VR_IO_CMD_TEST_PULSE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_TEST_PULSE&#160;&#160;&#160;0xC</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00196">196</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a5bef873bf38f1982a00df017e4851b9d" name="a5bef873bf38f1982a00df017e4851b9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bef873bf38f1982a00df017e4851b9d">&#9670;&#160;</a></span>VR_IO_CMD_SYNC</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_SYNC&#160;&#160;&#160;0xF</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00197">197</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ab16b36ce67452eda95bff568d78e1cd4" name="ab16b36ce67452eda95bff568d78e1cd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab16b36ce67452eda95bff568d78e1cd4">&#9670;&#160;</a></span>VR_IO_CMD_GPS_PULSE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_IO_CMD_GPS_PULSE&#160;&#160;&#160;0xE</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00198">198</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="aa6b8a71a8cf31a375f497b5b443a0f6c" name="aa6b8a71a8cf31a375f497b5b443a0f6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6b8a71a8cf31a375f497b5b443a0f6c">&#9670;&#160;</a></span>VR_ERROR_K_CH0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH0&#160;&#160;&#160;43</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00203">203</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="aa50a944e6e12fd850fa9ffa64e7c314f" name="aa50a944e6e12fd850fa9ffa64e7c314f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa50a944e6e12fd850fa9ffa64e7c314f">&#9670;&#160;</a></span>VR_ERROR_K_CH1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH1&#160;&#160;&#160;44</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00204">204</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a62726cb0f1fffc5e35d31f051781b706" name="a62726cb0f1fffc5e35d31f051781b706"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62726cb0f1fffc5e35d31f051781b706">&#9670;&#160;</a></span>VR_ERROR_K_CH2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH2&#160;&#160;&#160;45</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00205">205</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a22d25e19ba9183ca43d0a3c9328f8f9f" name="a22d25e19ba9183ca43d0a3c9328f8f9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22d25e19ba9183ca43d0a3c9328f8f9f">&#9670;&#160;</a></span>VR_ERROR_K_CH3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH3&#160;&#160;&#160;46</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00206">206</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a9ae8bf0601ff95ba90c721acb2f0ad90" name="a9ae8bf0601ff95ba90c721acb2f0ad90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ae8bf0601ff95ba90c721acb2f0ad90">&#9670;&#160;</a></span>VR_ERROR_K_CH4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH4&#160;&#160;&#160;47</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00207">207</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="af930f6e91a8aa4dc464e5c063dafa815" name="af930f6e91a8aa4dc464e5c063dafa815"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af930f6e91a8aa4dc464e5c063dafa815">&#9670;&#160;</a></span>VR_ERROR_K_CH5</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH5&#160;&#160;&#160;48</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00208">208</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a1640a23c5d5ae67bface7617adfb221f" name="a1640a23c5d5ae67bface7617adfb221f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1640a23c5d5ae67bface7617adfb221f">&#9670;&#160;</a></span>VR_ERROR_K_CH6</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH6&#160;&#160;&#160;49</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00209">209</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a9184b80c3dfec1c24681e849c2a837ff" name="a9184b80c3dfec1c24681e849c2a837ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9184b80c3dfec1c24681e849c2a837ff">&#9670;&#160;</a></span>VR_ERROR_K_CH7</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_ERROR_K_CH7&#160;&#160;&#160;50</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00210">210</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a4947baff19a64967317d0135b558c553" name="a4947baff19a64967317d0135b558c553"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4947baff19a64967317d0135b558c553">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH0&#160;&#160;&#160;51</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00212">212</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="adcfde470ad504328e62a838ee7929b77" name="adcfde470ad504328e62a838ee7929b77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcfde470ad504328e62a838ee7929b77">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH1&#160;&#160;&#160;52</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00213">213</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a7a117bed5fd965aa8a77158c2d4044cc" name="a7a117bed5fd965aa8a77158c2d4044cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a117bed5fd965aa8a77158c2d4044cc">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH2&#160;&#160;&#160;53</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00214">214</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a4d326971a1ce8b59a013ad7ecff1e90c" name="a4d326971a1ce8b59a013ad7ecff1e90c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d326971a1ce8b59a013ad7ecff1e90c">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH3&#160;&#160;&#160;54</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00215">215</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ae547a1d1507f79fcb102df39ab199591" name="ae547a1d1507f79fcb102df39ab199591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae547a1d1507f79fcb102df39ab199591">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH4&#160;&#160;&#160;55</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00216">216</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a1b244f0ccd4503c9d6fad6b6e5871440" name="a1b244f0ccd4503c9d6fad6b6e5871440"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b244f0ccd4503c9d6fad6b6e5871440">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH5</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH5&#160;&#160;&#160;56</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00217">217</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="aac96bd9086f72ea143dcf997fa327927" name="aac96bd9086f72ea143dcf997fa327927"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac96bd9086f72ea143dcf997fa327927">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH6</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH6&#160;&#160;&#160;57</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00218">218</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="ae7059626cdae8fdfdf0467c95b7f4846" name="ae7059626cdae8fdfdf0467c95b7f4846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7059626cdae8fdfdf0467c95b7f4846">&#9670;&#160;</a></span>VR_CRC_ERROR_REGS_CH7</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_REGS_CH7&#160;&#160;&#160;58</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00219">219</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a8a98833b73d4a0fd9e19feca712d238f" name="a8a98833b73d4a0fd9e19feca712d238f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a98833b73d4a0fd9e19feca712d238f">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH0&#160;&#160;&#160;59</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00221">221</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a7aed52bc34af17d4cbc8d2844b0c18a8" name="a7aed52bc34af17d4cbc8d2844b0c18a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7aed52bc34af17d4cbc8d2844b0c18a8">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH1&#160;&#160;&#160;60</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00222">222</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a11176e5a25b35ec73b37aac74d063a42" name="a11176e5a25b35ec73b37aac74d063a42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11176e5a25b35ec73b37aac74d063a42">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH2&#160;&#160;&#160;61</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00223">223</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="aeda8cdaff12775aaf9d0f6c7645ba2e4" name="aeda8cdaff12775aaf9d0f6c7645ba2e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeda8cdaff12775aaf9d0f6c7645ba2e4">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH3&#160;&#160;&#160;62</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00224">224</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a074146547e7884af30060556688fe07d" name="a074146547e7884af30060556688fe07d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a074146547e7884af30060556688fe07d">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH4&#160;&#160;&#160;63</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00225">225</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a409f6d185050a29c15cccafaf39f7667" name="a409f6d185050a29c15cccafaf39f7667"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a409f6d185050a29c15cccafaf39f7667">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH5</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH5&#160;&#160;&#160;64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00226">226</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a195f4914a19c50905e16043756bf5c79" name="a195f4914a19c50905e16043756bf5c79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a195f4914a19c50905e16043756bf5c79">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH6</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH6&#160;&#160;&#160;65</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00227">227</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a1ade2c6a0bf1ee09428d5bb01815ee84" name="a1ade2c6a0bf1ee09428d5bb01815ee84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ade2c6a0bf1ee09428d5bb01815ee84">&#9670;&#160;</a></span>VR_CRC_ERROR_DATA_CH7</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_CRC_ERROR_DATA_CH7&#160;&#160;&#160;66</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00228">228</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a5b9d103b4778ac2569bc4f319a28ee07" name="a5b9d103b4778ac2569bc4f319a28ee07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b9d103b4778ac2569bc4f319a28ee07">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH0&#160;&#160;&#160;67</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00230">230</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a83b7c757f3186181825ae0db8ff0f7d0" name="a83b7c757f3186181825ae0db8ff0f7d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83b7c757f3186181825ae0db8ff0f7d0">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH1&#160;&#160;&#160;68</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00231">231</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a388573da6b6c2f6b59c5a387377b2c13" name="a388573da6b6c2f6b59c5a387377b2c13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a388573da6b6c2f6b59c5a387377b2c13">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH2&#160;&#160;&#160;69</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00232">232</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="afedb7547925ef2e12bd8ea883f791814" name="afedb7547925ef2e12bd8ea883f791814"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afedb7547925ef2e12bd8ea883f791814">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH3&#160;&#160;&#160;70</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00233">233</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a5c4f72a502f23ca87847d969c56951bf" name="a5c4f72a502f23ca87847d969c56951bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c4f72a502f23ca87847d969c56951bf">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH4&#160;&#160;&#160;71</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00234">234</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a37540ea468289bd255cbbb642b8ab3f7" name="a37540ea468289bd255cbbb642b8ab3f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37540ea468289bd255cbbb642b8ab3f7">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH5</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH5&#160;&#160;&#160;72</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00235">235</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="af8f91627065c76d66a1e8ffd9d0e74e4" name="af8f91627065c76d66a1e8ffd9d0e74e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8f91627065c76d66a1e8ffd9d0e74e4">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH6</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH6&#160;&#160;&#160;73</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00236">236</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+
+</div>
+</div>
+<a id="a3208fbde1f9a71ac4c5df5cd40cdb1c3" name="a3208fbde1f9a71ac4c5df5cd40cdb1c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3208fbde1f9a71ac4c5df5cd40cdb1c3">&#9670;&#160;</a></span>VR_PROTOCOL_ERROR_REGS_CH7</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VR_PROTOCOL_ERROR_REGS_CH7&#160;&#160;&#160;74</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00237">237</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2090,7 +3260,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00135">135</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00240">240</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2106,7 +3276,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00136">136</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00241">241</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2122,7 +3292,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00137">137</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00242">242</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2138,7 +3308,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00138">138</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00243">243</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2154,7 +3324,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00139">139</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00244">244</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2170,7 +3340,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00140">140</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00245">245</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2186,7 +3356,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00141">141</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00246">246</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2202,7 +3372,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00142">142</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00247">247</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2218,7 +3388,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00143">143</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00248">248</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2234,7 +3404,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00144">144</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00249">249</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2250,7 +3420,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00145">145</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00250">250</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2266,7 +3436,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00146">146</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00251">251</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2282,7 +3452,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00147">147</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00252">252</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2298,7 +3468,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00148">148</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00253">253</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2314,7 +3484,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00149">149</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00254">254</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2330,7 +3500,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00150">150</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00255">255</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2346,7 +3516,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00151">151</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00256">256</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2362,7 +3532,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00152">152</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00257">257</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2378,7 +3548,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00153">153</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00258">258</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2394,7 +3564,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00154">154</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00259">259</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2410,7 +3580,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00155">155</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00260">260</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2426,7 +3596,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00156">156</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00261">261</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2442,7 +3612,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00157">157</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00262">262</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2458,7 +3628,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00158">158</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00263">263</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2474,7 +3644,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00159">159</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00264">264</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2490,7 +3660,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00160">160</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00265">265</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2506,7 +3676,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00161">161</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00266">266</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2522,7 +3692,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00162">162</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="a00068_source.html#l00267">267</a> of file <a class="el" href="a00068_source.html">FERS_Registers_5215.h</a>.</p>
 
 </div>
 </div>
@@ -2532,7 +3702,7 @@ Macros</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="a00068.html">FERS_Registers_5215.h</a></li>
-    <li class="footer">Generated on Tue Dec 23 2025 15:19:32 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+    <li class="footer">Generated on Tue Jul 21 2026 15:26:51 for CAEN FERS Library by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
   </ul>
 </div>
 </body>

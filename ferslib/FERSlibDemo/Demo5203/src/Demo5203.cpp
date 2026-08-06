@@ -100,6 +100,7 @@ typedef struct Demo_t {
     char brd_path[16][500];
     int num_brd;
     int acq_status;
+    int sync_mode;
     int Quit;
 //    int EHistoNbin;
     int AdapterType;
@@ -145,7 +146,7 @@ uint32_t StatusReg[FERSLIB_MAX_NBRD];	// Acquisition Status Register
 float BrdTemp[FERSLIB_MAX_NBRD][4];
 uint64_t CurrentTime, PrevKbTime, PrevRateTime, ElapsedTime, StartTime, StopTime;
 Stats5203_t stats;
-ServEvent_t sEvt[FERSLIB_MAX_NBRD];
+ServEvent5203_t sEvt[FERSLIB_MAX_NBRD];
 /*************************************************************/
 
 
@@ -287,6 +288,17 @@ int get_brd_path_from_file(FILE* f_ini, Demo_t* cfg) {
             }
             sprintf(cfg->brd_path[brd], "%s", parval);
             ++num_brd;
+        }
+        if (strstr(tstr, "SyncMode") != NULL) {
+            sscanf(tstr, "%s %s", str1, parval);
+            if (strstr(parval, "MANUAL") != NULL)				    cfg->sync_mode = STARTRUN_ASYNC;  // keep "MANUAL" option for backward compatibility
+            else if (strstr(parval, "ASYNC") != NULL)			    cfg->sync_mode = STARTRUN_ASYNC;
+            else if (strstr(parval, "CHAIN_T0") != NULL)		    cfg->sync_mode = STARTRUN_CHAIN_T0;
+            else if (strstr(parval, "CHAIN_T1") != NULL)		    cfg->sync_mode = STARTRUN_CHAIN_T1;
+            else if (strstr(parval, "TDL") != NULL)				    cfg->sync_mode = STARTRUN_TDL;
+            else if (strstr(parval, "TDL_EXTRUN") != NULL)		    cfg->sync_mode = STARTRUN_TDL_EXTRUN;
+            else if (strstr(parval, "TDL_EXTRUN_EXTCLK") != NULL)	cfg->sync_mode = STARTRUN_TDL_EXTRUN_EXTCLK;
+            else if (strstr(parval, "TDL_GPS") != NULL)			    cfg->sync_mode = STARTRUN_TDL_GPS;
         }
     }
     return num_brd;
@@ -1070,7 +1082,7 @@ int main(int argc, char* argv[])
                 }
                 if (!FERS_TDLchainsInitialized(cnc_handle[cnc])) {
                     printf("Initializing TDL chains. This will take a few seconds...\n");
-                    ret = FERS_InitTDLchains(cnc_handle[cnc], this_cfg.FiberDelayAdjust[cnc]);
+                    ret = FERS_EnumTDLchains(cnc_handle[cnc], this_cfg.FiberDelayAdjust[cnc]);
                     if (ret != 0) {
                         printf("Failure in TDL chain init\n");
                         return FERSLIB_ERR_TDL_ERROR;
@@ -1133,7 +1145,8 @@ int main(int argc, char* argv[])
             return FERSLIB_ERR_GENERIC;
         }
     }
-
+    if (FERS_CONNECTIONTYPE(handle[0] == FERS_CONNECTIONTYPE_TDL))
+        FERS_SyncTDLchains(cnc_handle, this_cfg.sync_mode);
 
 LoadConfigFERS:
 	fcfg = fopen(cfg_file, "r");
@@ -1159,7 +1172,7 @@ LoadConfigFERS:
         //! [InitReadout]
         FERS_InitReadout(handle[b], 0, &a1);
         //! [InitReadout]
-        memset(&sEvt[b], 0, sizeof(ServEvent_t));
+        memset(&sEvt[b], 0, sizeof(ServEvent5203_t));
     }
 
     //CreateStatistics(this_cfg.num_brd, FERSLIB_MAX_NCH_5202, this_cfg.EHistoNbin);
@@ -1391,8 +1404,8 @@ ConfigFERS:
                         }
                     }
                 } else if (dtq == DTQ_SERVICE) {
-                    ServEvent_t* Ev = (ServEvent_t*)Event;
-                    memcpy(&sEvt[b], Ev, sizeof(ServEvent_t));
+                    ServEvent5203_t* Ev = (ServEvent5203_t*)Event;
+                    memcpy(&sEvt[b], Ev, sizeof(ServEvent5203_t));
                     stats.last_serv_tstamp_us[b] = Ev->tstamp_us;
                     stats.TotTrgCnt[b].cnt = Ev->TotTrg_cnt;
                     stats.LostTrgCnt[b].cnt = Ev->RejTrg_cnt;

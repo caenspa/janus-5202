@@ -1,6 +1,6 @@
 #	Copyright (C) 2020-2023 CAEN SpA
 #
-#	This file is part of the CAEN FE Low Level Library.
+#	This file is part of the CAEN FERS Low Level Library.
 
 ACLOCAL_AMFLAGS = -I m4
 SUBDIRS = src

@@ -56,9 +56,21 @@ var a00087 =
     ] ],
     [ "FERSLIB_StartMode", "a00087.html#ga96f88575dab2e7179e25f0afa4fff8ac", [
       [ "STARTRUN_ASYNC", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca583edab481e19244d7e2100d1ab5d04c", null ],
+      [ "STARTRUN_TDL", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8", null ],
+      [ "STARTRUN_TDL_EXTRUN", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8acaad7045abd4aa0349424c1faa4a2fda29", null ],
+      [ "STARTRUN_TDL_EXTRUN_EXTCLK", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca3235a822b235039032e41eb0e4918cfb", null ],
+      [ "STARTRUN_TDL_EXTCLK", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca0d2a7d508b3d5818f07b56df59b85c7b", null ],
+      [ "STARTRUN_TDL_GPS", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca16c454548b79ee9b22d7520e460aa5d3", null ],
       [ "STARTRUN_CHAIN_T0", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8acaa81a1f67e8a9220e27300613c64d77b3", null ],
-      [ "STARTRUN_CHAIN_T1", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca79de8a583d74fafddec9d7d806a11c80", null ],
-      [ "STARTRUN_TDL", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca78ad86a4d5b67104fff1b3d60c6b24a8", null ]
+      [ "STARTRUN_CHAIN_T1", "a00087.html#gga96f88575dab2e7179e25f0afa4fff8aca79de8a583d74fafddec9d7d806a11c80", null ]
+    ] ],
+    [ "FERSLIB_ExtRunSource", "a00087.html#ga27a27c0a2a6acebe277ee26f38a46e2f", [
+      [ "EXTRUN_SYNCIN", "a00087.html#gga27a27c0a2a6acebe277ee26f38a46e2fa464b7280bb44252a70ac995c158a2a72", null ],
+      [ "EXTRUN_LEMORA", "a00087.html#gga27a27c0a2a6acebe277ee26f38a46e2faabb8790375636a08e9768b65f0398012", null ],
+      [ "EXTRUN_LEMORB", "a00087.html#gga27a27c0a2a6acebe277ee26f38a46e2fab7fd9cf55e53610a10cd5fe429aeebc1", null ],
+      [ "EXTRUN_LEMOFA", "a00087.html#gga27a27c0a2a6acebe277ee26f38a46e2fae2cc0274bbb0480d4f0bb3a6e342264d", null ],
+      [ "EXTRUN_LEMOFB", "a00087.html#gga27a27c0a2a6acebe277ee26f38a46e2fa878e4a38073f3d9576442b64144ae83d", null ],
+      [ "EXTRUN_GPS", "a00087.html#gga27a27c0a2a6acebe277ee26f38a46e2fa2e9cf22dceb3d4190ed6d25a7474a7d1", null ]
     ] ],
     [ "FERSLIB_GlitchFilterModes", "a00087.html#ga67e42f15a165bf66e22c96dce00f3adf", [
       [ "GLITCHFILTERMODE_DISABLED", "a00087.html#gga67e42f15a165bf66e22c96dce00f3adfabae85a143e9e7cfc402a68d1475f8ea7", null ],
